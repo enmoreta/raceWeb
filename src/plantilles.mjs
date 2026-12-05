@@ -132,10 +132,13 @@ ${cos}
     </div>
     <div>
       <p class="text-sm font-semibold text-white">Organitza</p>
-      <div class="mt-2 flex items-center gap-3">
-        <img src="img/logo-aebe.png" alt="" class="size-12 shrink-0">
-        <p class="text-sm">${esc(edicio.organitza.nom)}</p>
-      </div>
+      ${(() => {
+        const entitat = `<img src="img/logo-aebe.png" alt="" class="size-12 shrink-0">
+        <span class="text-sm">${esc(edicio.organitza.nom)}${edicio.organitza.web ? `<span class="mt-0.5 block text-xs text-verdera-300 group-hover:text-white">Web de l'associació →</span>` : ""}</span>`;
+        return edicio.organitza.web
+          ? `<a href="${esc(edicio.organitza.web)}" class="group mt-2 flex items-center gap-3 hover:text-white">${entitat}</a>`
+          : `<div class="mt-2 flex items-center gap-3">${entitat}</div>`;
+      })()}
       <a href="mailto:${esc(edicio.organitza.correu)}" class="mt-1 block text-sm text-terra-300 hover:underline">${esc(edicio.organitza.correu)}</a>
       <a href="organitzacio.html" class="mt-3 block text-sm text-verdera-300 hover:text-white hover:underline">Organitzadors i col·laboradors →</a>
     </div>
@@ -290,7 +293,7 @@ ${
     startDate: edicio.dies[0],
     endDate: edicio.dies[edicio.dies.length - 1],
     location: { "@type": "Place", name: `${edicio.puntDeSortida}, ${edicio.lloc}`, address: { "@type": "PostalAddress", addressLocality: edicio.lloc, addressCountry: "ES" } },
-    organizer: { "@type": "Organization", name: edicio.organitza.nom, email: edicio.organitza.correu },
+    organizer: { "@type": "Organization", name: edicio.organitza.nom, email: edicio.organitza.correu, ...(edicio.organitza.web ? { url: edicio.organitza.web } : {}) },
     ...(edicio.inscripcions ? { offers: { "@type": "Offer", url: edicio.inscripcions } } : {}),
   };
 

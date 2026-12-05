@@ -46,6 +46,7 @@
       "properties": {
         "nom": { "type": "string" },
         "correu": { "type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$" },
+        "web": { "$ref": "#/definitions/url", "description": "Web de l'associació (al peu de totes les pàgines). Quan hi hagi domini: https://balcoemporda.cat/" },
         "instagram": { "$ref": "#/definitions/url" },
         "facebook": { "$ref": "#/definitions/url" }
       }

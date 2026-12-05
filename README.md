@@ -64,14 +64,18 @@ Cada push a `main` executa `.github/workflows/pages.yml`, que genera la web i la
 
 Com que es publica amb GitHub Actions, el domini es configura només a GitHub: no cal cap fitxer `CNAME` al repositori (amb Actions, GitHub no el fa servir).
 
-1. Al registrador del domini (per exemple `trailbalcoemporda.cat`), afegeix-hi aquests registres DNS:
-   - Quatre registres **A** a l'arrel: `185.199.108.153`, `185.199.109.153`, `185.199.110.153` i `185.199.111.153`.
-   - Un **CNAME** de `www` a `enmoreta.github.io`.
-2. Al repositori, a **Settings › Pages › Custom domain**, escriu el domini i desa'l.
-3. Quan la comprovació surti en verd, marca **Enforce HTTPS**. El certificat pot trigar fins a una hora.
-4. A la configuració del compte de GitHub, a **Settings › Pages › Verified domains**, verifica el domini. Així cap altre repositori no el pot fer servir.
+La previsió és un sol domini per a l'associació, `balcoemporda.cat`, amb la seva pàgina de presentació a l'arrel (repositori i projecte `C:\Codi\BalcoEmporda`) i aquesta web al subdomini **`trail.balcoemporda.cat`**. Els passos complets i la taula de registres DNS són al README d'aquell projecte. Per a aquesta web només cal:
 
-El domini s'hauria de registrar a nom de l'associació i amb el seu correu.
+1. Al registrador, un registre **CNAME** de `trail` a `enmoreta.github.io`.
+2. En aquest repositori, a **Settings › Pages › Custom domain**, escriu `trail.balcoemporda.cat` i desa'l.
+3. Quan la comprovació surti en verd, marca **Enforce HTTPS**. El certificat pot trigar fins a una hora.
+4. A la configuració del compte de GitHub, a **Settings › Pages › Verified domains**, verifica `balcoemporda.cat`. Així cap altre repositori no pot fer servir el domini ni els seus subdominis.
+
+L'adreça actual (`enmoreta.github.io/raceWeb/`) continuarà funcionant: GitHub la redirigeix al domini nou.
+
+Els enllaços a la pàgina de l'associació (`organitza.web` a `data/edicio.json` i l'entitat de l'associació a `data/organitzacio.json`) apunten ara a `https://enmoreta.github.io/assWeb/`. Quan el domini funcioni, es poden canviar per `https://balcoemporda.cat/`; mentrestant, també es redirigeixen sols.
+
+El domini s'hauria de registrar a nom de l'associació i amb el seu correu. El registre del `.cat` té una oferta per a entitats sense ànim de lucre (6 € l'any + IVA, també a les renovacions): cal demanar el codi a domini.cat **abans** de registrar el domini.
 
 Quan hi hagi domini, cal fer absoluta l'adreça de `og:image` a `src/plantilles.mjs`, perquè la imatge surti en compartir enllaços.
 
