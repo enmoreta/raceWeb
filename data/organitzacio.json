@@ -1,4 +1,5 @@
 {
+  "$schema": "../esquemes/organitzacio.schema.json",
   "grups": [
     {
       "titol": "Organitzen",

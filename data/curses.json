@@ -1,4 +1,5 @@
 {
+  "$schema": "../esquemes/curses.schema.json",
   "productes": {
     "cursa": ["Aigua", "Coca-cola", "Aquarius", "Plàtan", "Taronja", "Fuet", "Xocolata", "Llaminadures"],
     "final": ["Aigua", "Coca-cola", "Aquarius", "Plàtan", "Taronja", "Fuet", "Xocolata", "Llaminadures", "Cervesa", "Entrepà"],

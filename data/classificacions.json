@@ -1,4 +1,5 @@
 {
+  "$schema": "../esquemes/classificacions.schema.json",
   "font": "curses.cat",
   "anys": [
     { "any": 2026, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2026" },

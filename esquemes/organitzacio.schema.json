@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Organització (data/organitzacio.json)",
+  "description": "Grups d'entitats (organitzen, col·laboren...) de la pàgina organitzacio.html.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["grups"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "grups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["titol", "entitats"],
+        "properties": {
+          "titol": { "type": "string", "description": "Per exemple «Organitzen» o «Col·laboren»." },
+          "entitats": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["nom"],
+              "properties": {
+                "nom": { "type": "string" },
+                "logo": { "type": "string", "pattern": "^img/", "description": "Imatge dins de public/, per exemple img/entitats/fito.png. Sense logo, surt la inicial." },
+                "url": { "type": "string", "pattern": "^https?://", "description": "Web o xarxa social de l'entitat (opcional)." },
+                "credit": { "type": "string", "description": "Crèdit de la llicència del logo, si cal (per exemple, imatges de Wikimedia Commons)." }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

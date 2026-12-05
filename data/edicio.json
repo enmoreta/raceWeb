@@ -1,4 +1,5 @@
 {
+  "$schema": "../esquemes/edicio.schema.json",
   "any": 2027,
   "nom": "Trail Balcó de l'Empordà",
   "lema": "Verdera en estat pur",

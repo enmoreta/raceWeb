@@ -1,4 +1,5 @@
 {
+  "$schema": "../esquemes/reglament.schema.json",
   "actualitzat": "2026-11-17",
   "comunes": [
     "Les inscripcions es fan a curses.cat i tanquen el divendres 19/2/2027. L'organització es reserva el dret d'acceptar-ne el mateix dia de la prova.",

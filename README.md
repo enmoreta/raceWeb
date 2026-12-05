@@ -13,6 +13,7 @@ Prototip per substituir la web de Wix (trailbalcoemporda.wixsite.com). Les dades
 | `data/tracks/*.gpx` | Track de cada cursa: se'n dibuixa el perfil i es pot descarregar |
 | `data/classificacions.json` | Anys de les classificacions i la seva adreça a curses.cat |
 | `data/classificacions/AAAA.json` | Classificacions de cada any, importades de curses.cat amb `npm run classificacions` |
+| `esquemes/*.schema.json` | Esquemes dels JSON de `data/` (cada JSON hi apunta amb `$schema`): l'editor suggereix els camps, explica què és cada un i marca els errors |
 | `src/importa-classificacions.mjs` | Importador de les classificacions |
 | `src/plantilles.mjs` | L'HTML de cada tipus de pàgina |
 | `src/build.mjs` | Llegeix les dades, les comprova i genera `dist/` |
@@ -39,6 +40,19 @@ npm run dev
 ```
 
 La web es pot provar a http://localhost:5180. `npm run build` només genera `dist/`.
+
+Les comandes de cada dia (git, veure la web, classificacions) són a [COMANDES.md](COMANDES.md).
+
+### Editar les dades
+
+La manera més senzilla és amb VS Code: a l'ordinador, o al navegador prement `.` a la pàgina del repositori de GitHub (github.dev). Gràcies als esquemes de `esquemes/`, en obrir un JSON de `data/`:
+- en escriure, `Ctrl+Espai` mostra els camps possibles;
+- passant el ratolí per sobre d'un camp, se'n veu l'explicació;
+- els errors (un preu entre cometes, una hora mal escrita, un camp mal escrit o que falta) surten subratllats en vermell, i a la pestanya **Problemes**.
+
+Els esquemes comproven la forma de les dades. Les relacions entre fitxers (que el dia d'una cursa sigui de l'edició, que el darrer avituallament coincideixi amb la distància...) les comprova `npm run build`, i també el workflow en publicar. Si troba un error, la web publicada no canvia.
+
+Si s'afegeix un camp nou a les dades, cal afegir-lo també a l'esquema corresponent. Si no, l'editor el marcarà com a desconegut.
 
 Per preparar una edició nova: canvia l'any, els dies i l'enllaç d'inscripcions a `edicio.json`, i els preus i les dates a `curses.json`. Quan curses.cat publiqui la classificació, afegeix l'any i la seva adreça a `classificacions.json` i executa `npm run classificacions`. Si curses.cat corregeix una classificació, torna-la a baixar amb `npm run classificacions -- 2027`.
 

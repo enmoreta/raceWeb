@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Classificacions (data/classificacions.json)",
+  "description": "Anys amb classificació i la seva adreça a curses.cat. Els resultats es baixen amb «npm run classificacions».",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["font", "anys"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "font": { "type": "string" },
+    "anys": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["any", "url"],
+        "properties": {
+          "any": { "type": "integer", "minimum": 2000 },
+          "url": { "type": "string", "pattern": "^https://www\\.curses\\.cat/", "description": "Adreça de la classificació a curses.cat." }
+        }
+      }
+    }
+  }
+}
