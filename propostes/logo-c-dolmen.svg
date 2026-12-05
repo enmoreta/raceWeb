@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect x="8" y="8" width="184" height="184" rx="36" fill="#faf8f5" stroke="#1d372d" stroke-width="6"/>
+  <circle cx="100" cy="98" r="22" fill="#c85a27"/>
+  <rect x="58" y="104" width="84" height="22" fill="#3b82a6" opacity=".45"/>
+  <path d="M58 116 Q80 108 100 116 T142 114 L142 126 L58 126 Z" fill="#468064" opacity=".8"/>
+  <path d="M34 66 L166 58 L170 74 L30 80 Z" fill="#1d372d"/>
+  <path d="M42 80 L60 80 L62 130 L40 130 Z" fill="#1d372d"/>
+  <path d="M140 78 L160 76 L162 130 L138 130 Z" fill="#1d372d"/>
+  <rect x="26" y="130" width="148" height="6" rx="3" fill="#1d372d"/>
+  <text x="100" y="162" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="900" fill="#1d372d" letter-spacing="0.5">BALCÓ DE L'EMPORDÀ</text>
+  <text x="100" y="180" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif" font-size="11" font-weight="700" fill="#c85a27" letter-spacing="6">TRAIL</text>
+</svg>

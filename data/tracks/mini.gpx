@@ -1,0 +1,873 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<gpx xmlns:gpxtpx1="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:trp="http://www.garmin.com/xmlschemas/TripExtensions/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v2" version="1.1" creator="RouteConverter 3.1">
+    <metadata>
+        <name>Wikiloc - Marxa Balcó de l'Empordà 2023</name>
+        <author>
+            <name>Associació Excursionista Balcó de l'Empordà</name>
+            <link href="https://www.wikiloc.com/wikiloc/user.do?id=7800921">
+                <text>Associació Excursionista Balcó de l'Empordà on Wikiloc</text>
+            </link>
+        </author>
+        <link href="https://www.wikiloc.com/hiking-trails/marxa-balco-de-lemporda-2023-124226294">
+            <text>Marxa Balcó de l'Empordà 2023 on Wikiloc</text>
+        </link>
+        <time>2025-06-10T10:29:56.834Z</time>
+    </metadata>
+    <trk>
+        <name>Marxa Balcó de l'Empordà 2023</name>
+        <cmt>Ruta de la Marxa Balcó de l'Empordà. 
+Se celebrarà el 12 de febrer de 2023 a Palau-saverdera</cmt>
+        <desc>Ruta de la Marxa Balcó de l'Empordà.,
+Se celebrarà el 12 de febrer de 2023 a Palau-saverdera</desc>
+        <trkseg>
+            <trkpt lat="42.308713" lon="3.148822">
+                <ele>101.5</ele>
+                <time>2020-11-23T14:26:21.000Z</time>
+                <name>Position 1</name>
+            </trkpt>
+            <trkpt lat="42.308641" lon="3.148586">
+                <ele>100.1</ele>
+                <time>2020-11-23T14:26:41.000Z</time>
+                <name>Position 2</name>
+            </trkpt>
+            <trkpt lat="42.308252" lon="3.148795">
+                <ele>100.3</ele>
+                <time>2020-11-23T14:27:01.000Z</time>
+                <name>Position 3</name>
+            </trkpt>
+            <trkpt lat="42.30831" lon="3.14889">
+                <ele>103.1</ele>
+                <time>2020-11-23T14:27:21.000Z</time>
+                <name>Position 4</name>
+            </trkpt>
+            <trkpt lat="42.308389" lon="3.14904">
+                <ele>104.6</ele>
+                <time>2020-11-23T14:27:41.000Z</time>
+                <name>Position 5</name>
+            </trkpt>
+            <trkpt lat="42.308412" lon="3.149051">
+                <ele>104.9</ele>
+                <time>2020-11-23T14:28:01.000Z</time>
+                <name>Position 6</name>
+            </trkpt>
+            <trkpt lat="42.308451" lon="3.149088">
+                <ele>105.1</ele>
+                <time>2020-11-23T14:28:21.000Z</time>
+                <name>Position 7</name>
+            </trkpt>
+            <trkpt lat="42.308471" lon="3.149115">
+                <ele>105.5</ele>
+                <time>2020-11-23T14:28:41.000Z</time>
+                <name>Position 8</name>
+            </trkpt>
+            <trkpt lat="42.308482" lon="3.149128">
+                <ele>102.4</ele>
+                <time>2020-11-23T14:29:01.000Z</time>
+                <name>Position 9</name>
+            </trkpt>
+            <trkpt lat="42.308752" lon="3.149536">
+                <ele>105.0</ele>
+                <time>2020-11-23T14:29:21.000Z</time>
+                <name>Position 10</name>
+            </trkpt>
+            <trkpt lat="42.308949" lon="3.149993">
+                <ele>109.1</ele>
+                <time>2020-11-23T14:29:41.000Z</time>
+                <name>Position 11</name>
+            </trkpt>
+            <trkpt lat="42.309098" lon="3.150458">
+                <ele>113.1</ele>
+                <time>2020-11-23T14:30:21.000Z</time>
+                <name>Position 12</name>
+            </trkpt>
+            <trkpt lat="42.309663" lon="3.150466">
+                <ele>118.1</ele>
+                <time>2020-11-23T14:31:01.000Z</time>
+                <name>Position 13</name>
+            </trkpt>
+            <trkpt lat="42.310051" lon="3.150714">
+                <ele>125.4</ele>
+                <time>2020-11-23T14:31:41.000Z</time>
+                <name>Position 14</name>
+            </trkpt>
+            <trkpt lat="42.309952" lon="3.151513">
+                <ele>128.0</ele>
+                <time>2020-11-23T14:32:21.000Z</time>
+                <name>Position 15</name>
+            </trkpt>
+            <trkpt lat="42.309273" lon="3.152343">
+                <ele>126.4</ele>
+                <time>2020-11-23T14:33:01.000Z</time>
+                <name>Position 16</name>
+            </trkpt>
+            <trkpt lat="42.310303" lon="3.153994">
+                <ele>144.8</ele>
+                <time>2020-11-23T14:33:41.000Z</time>
+                <name>Position 17</name>
+            </trkpt>
+            <trkpt lat="42.310868" lon="3.155305">
+                <ele>152.0</ele>
+                <time>2020-11-23T14:34:21.000Z</time>
+                <name>Position 18</name>
+            </trkpt>
+            <trkpt lat="42.310602" lon="3.156447">
+                <ele>159.9</ele>
+                <time>2020-11-23T14:35:01.000Z</time>
+                <name>Position 19</name>
+            </trkpt>
+            <trkpt lat="42.310703" lon="3.15679">
+                <ele>163.3</ele>
+                <time>2020-11-23T14:35:41.000Z</time>
+                <name>Position 20</name>
+            </trkpt>
+            <trkpt lat="42.310866" lon="3.157085">
+                <ele>166.4</ele>
+                <time>2020-11-23T14:36:21.000Z</time>
+                <name>Position 21</name>
+            </trkpt>
+            <trkpt lat="42.311594" lon="3.157356">
+                <ele>179.1</ele>
+                <time>2020-11-23T14:37:01.000Z</time>
+                <name>Position 22</name>
+            </trkpt>
+            <trkpt lat="42.311824" lon="3.157659">
+                <ele>190.1</ele>
+                <time>2020-11-23T14:37:41.000Z</time>
+                <name>Position 23</name>
+            </trkpt>
+            <trkpt lat="42.31254" lon="3.157094">
+                <ele>196.7</ele>
+                <time>2020-11-23T14:38:21.000Z</time>
+                <name>Position 24</name>
+            </trkpt>
+            <trkpt lat="42.312954" lon="3.156984">
+                <ele>201.7</ele>
+                <time>2020-11-23T14:39:01.000Z</time>
+                <name>Position 25</name>
+            </trkpt>
+            <trkpt lat="42.313398" lon="3.158126">
+                <ele>234.5</ele>
+                <time>2020-11-23T14:39:41.000Z</time>
+                <name>Position 26</name>
+            </trkpt>
+            <trkpt lat="42.314691" lon="3.159486">
+                <ele>275.6</ele>
+                <time>2020-11-23T14:40:21.000Z</time>
+                <name>Position 27</name>
+            </trkpt>
+            <trkpt lat="42.315076" lon="3.159713">
+                <ele>277.4</ele>
+                <time>2020-11-23T14:41:01.000Z</time>
+                <name>Position 28</name>
+            </trkpt>
+            <trkpt lat="42.315962" lon="3.160946">
+                <ele>292.9</ele>
+                <time>2020-11-23T14:41:41.000Z</time>
+                <name>Position 29</name>
+            </trkpt>
+            <trkpt lat="42.316172" lon="3.160898">
+                <ele>295.2</ele>
+                <time>2020-11-23T14:42:21.000Z</time>
+                <name>Position 30</name>
+            </trkpt>
+            <trkpt lat="42.316462" lon="3.161814">
+                <ele>316.8</ele>
+                <time>2020-11-23T14:43:01.000Z</time>
+                <name>Position 31</name>
+            </trkpt>
+            <trkpt lat="42.317036" lon="3.16268">
+                <ele>341.6</ele>
+                <time>2020-11-23T14:43:41.000Z</time>
+                <name>Position 32</name>
+            </trkpt>
+            <trkpt lat="42.317869" lon="3.162908">
+                <ele>367.2</ele>
+                <time>2020-11-23T14:44:21.000Z</time>
+                <name>Position 33</name>
+            </trkpt>
+            <trkpt lat="42.318086" lon="3.162833">
+                <ele>374.4</ele>
+                <time>2020-11-23T14:45:01.000Z</time>
+                <name>Position 34</name>
+            </trkpt>
+            <trkpt lat="42.318155" lon="3.162624">
+                <ele>383.7</ele>
+                <time>2020-11-23T14:45:41.000Z</time>
+                <name>Position 35</name>
+            </trkpt>
+            <trkpt lat="42.317891" lon="3.162356">
+                <ele>383.7</ele>
+                <time>2020-11-23T14:46:21.000Z</time>
+                <name>Position 36</name>
+            </trkpt>
+            <trkpt lat="42.317875" lon="3.162224">
+                <ele>388.8</ele>
+                <time>2020-11-23T14:47:01.000Z</time>
+                <name>Position 37</name>
+            </trkpt>
+            <trkpt lat="42.317988" lon="3.162267">
+                <ele>391.5</ele>
+                <time>2020-11-23T14:47:41.000Z</time>
+                <name>Position 38</name>
+            </trkpt>
+            <trkpt lat="42.317873" lon="3.161959">
+                <ele>398.8</ele>
+                <time>2020-11-23T14:48:21.000Z</time>
+                <name>Position 39</name>
+            </trkpt>
+            <trkpt lat="42.318228" lon="3.161415">
+                <ele>413.4</ele>
+                <time>2020-11-23T14:49:01.000Z</time>
+                <name>Position 40</name>
+            </trkpt>
+            <trkpt lat="42.318123" lon="3.160835">
+                <ele>414.2</ele>
+                <time>2020-11-23T14:49:41.000Z</time>
+                <name>Position 41</name>
+            </trkpt>
+            <trkpt lat="42.318522" lon="3.160119">
+                <ele>426.7</ele>
+                <time>2020-11-23T14:50:21.000Z</time>
+                <name>Position 42</name>
+            </trkpt>
+            <trkpt lat="42.318712" lon="3.159996">
+                <ele>425.9</ele>
+                <time>2020-11-23T14:51:01.000Z</time>
+                <name>Position 43</name>
+            </trkpt>
+            <trkpt lat="42.31925" lon="3.160028">
+                <ele>430.0</ele>
+                <time>2020-11-23T14:51:41.000Z</time>
+                <name>Position 44</name>
+            </trkpt>
+            <trkpt lat="42.319389" lon="3.159746">
+                <ele>425.6</ele>
+                <time>2020-11-23T14:52:21.000Z</time>
+                <name>Position 45</name>
+            </trkpt>
+            <trkpt lat="42.319768" lon="3.15947">
+                <ele>427.7</ele>
+                <time>2020-11-23T14:53:01.000Z</time>
+                <name>Position 46</name>
+            </trkpt>
+            <trkpt lat="42.319877" lon="3.158048">
+                <ele>430.1</ele>
+                <time>2020-11-23T14:53:41.000Z</time>
+                <name>Position 47</name>
+            </trkpt>
+            <trkpt lat="42.319671" lon="3.157608">
+                <ele>431.9</ele>
+                <time>2020-11-23T14:54:21.000Z</time>
+                <name>Position 48</name>
+            </trkpt>
+            <trkpt lat="42.319839" lon="3.156964">
+                <ele>435.5</ele>
+                <time>2020-11-23T14:55:01.000Z</time>
+                <name>Position 49</name>
+            </trkpt>
+            <trkpt lat="42.320289" lon="3.156573">
+                <ele>442.5</ele>
+                <time>2020-11-23T14:55:41.000Z</time>
+                <name>Position 50</name>
+            </trkpt>
+            <trkpt lat="42.320323" lon="3.156205">
+                <ele>441.7</ele>
+                <time>2020-11-23T14:56:21.000Z</time>
+                <name>Position 51</name>
+            </trkpt>
+            <trkpt lat="42.320638" lon="3.15583">
+                <ele>443.7</ele>
+                <time>2020-11-23T14:57:01.000Z</time>
+                <name>Position 52</name>
+            </trkpt>
+            <trkpt lat="42.321052" lon="3.155717">
+                <ele>447.4</ele>
+                <time>2020-11-23T14:57:41.000Z</time>
+                <name>Position 53</name>
+            </trkpt>
+            <trkpt lat="42.321345" lon="3.154904">
+                <ele>444.3</ele>
+                <time>2020-11-23T14:58:21.000Z</time>
+                <name>Position 54</name>
+            </trkpt>
+            <trkpt lat="42.32173" lon="3.154802">
+                <ele>449.1</ele>
+                <time>2020-11-23T14:59:01.000Z</time>
+                <name>Position 55</name>
+            </trkpt>
+            <trkpt lat="42.322386" lon="3.154279">
+                <ele>452.1</ele>
+                <time>2020-11-23T14:59:41.000Z</time>
+                <name>Position 56</name>
+            </trkpt>
+            <trkpt lat="42.323088" lon="3.154531">
+                <ele>459.4</ele>
+                <time>2020-11-23T15:00:21.000Z</time>
+                <name>Position 57</name>
+            </trkpt>
+            <trkpt lat="42.323306" lon="3.154113">
+                <ele>454.7</ele>
+                <time>2020-11-23T15:01:01.000Z</time>
+                <name>Position 58</name>
+            </trkpt>
+            <trkpt lat="42.323917" lon="3.153753">
+                <ele>457.1</ele>
+                <time>2020-11-23T15:01:41.000Z</time>
+                <name>Position 59</name>
+            </trkpt>
+            <trkpt lat="42.323279" lon="3.153018">
+                <ele>451.6</ele>
+                <time>2020-11-23T15:02:21.000Z</time>
+                <name>Position 60</name>
+            </trkpt>
+            <trkpt lat="42.323037" lon="3.152151">
+                <ele>452.9</ele>
+                <time>2020-11-23T15:03:01.000Z</time>
+                <name>Position 61</name>
+            </trkpt>
+            <trkpt lat="42.323688" lon="3.151497">
+                <ele>455.9</ele>
+                <time>2020-11-23T15:03:41.000Z</time>
+                <name>Position 62</name>
+            </trkpt>
+            <trkpt lat="42.324117" lon="3.151502">
+                <ele>461.4</ele>
+                <time>2020-11-23T15:04:21.000Z</time>
+                <name>Position 63</name>
+            </trkpt>
+            <trkpt lat="42.324398" lon="3.149866">
+                <ele>461.9</ele>
+                <time>2020-11-23T15:05:01.000Z</time>
+                <name>Position 64</name>
+            </trkpt>
+            <trkpt lat="42.3244773" lon="3.1496031">
+                <ele>456.0</ele>
+                <name>65 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3246241" lon="3.1495656">
+                <ele>459.0</ele>
+                <name>67 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3244892" lon="3.1493188">
+                <ele>454.0</ele>
+                <name>66 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3248462" lon="3.149292">
+                <ele>462.0</ele>
+                <name>68 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.324985" lon="3.1491686">
+                <ele>463.0</ele>
+                <name>69 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3248581" lon="3.1486215">
+                <ele>461.0</ele>
+                <name>70 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3251555" lon="3.1484498">
+                <ele>465.0</ele>
+                <name>71 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3251436" lon="3.1483693">
+                <ele>465.0</ele>
+                <name>72 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3253816" lon="3.148026">
+                <ele>464.0</ele>
+                <name>73 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3255918" lon="3.1477256">
+                <ele>464.0</ele>
+                <name>74 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3256672" lon="3.1473608">
+                <ele>463.0</ele>
+                <name>75 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3258932" lon="3.1471141">
+                <ele>464.0</ele>
+                <name>76 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3259567" lon="3.1469638">
+                <ele>465.0</ele>
+                <name>77 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3258774" lon="3.1467225">
+                <ele>462.0</ele>
+                <name>78 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3257544" lon="3.1460519">
+                <ele>458.0</ele>
+                <name>79 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3254768" lon="3.1453545">
+                <ele>454.0</ele>
+                <name>80 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3250048" lon="3.1447376">
+                <ele>447.0</ele>
+                <name>81 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3249453" lon="3.1442387">
+                <ele>445.0</ele>
+                <name>82 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3249612" lon="3.1439705">
+                <ele>444.0</ele>
+                <name>83 Carretera de Sant Pere de Rodes, 17495 el Port de la Selva, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.324862" lon="3.1436808">
+                <ele>444.0</ele>
+                <name>84 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.324981" lon="3.1432624">
+                <ele>444.0</ele>
+                <name>85 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3248025" lon="3.1427581">
+                <ele>445.0</ele>
+                <name>86 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3248025" lon="3.1426616">
+                <ele>445.0</ele>
+                <name>87 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3246399" lon="3.14227">
+                <ele>445.0</ele>
+                <name>88 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3241838" lon="3.1419267">
+                <ele>441.0</ele>
+                <name>89 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3239816" lon="3.1419588">
+                <ele>438.0</ele>
+                <name>90 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3238189" lon="3.1420983">
+                <ele>437.0</ele>
+                <name>91 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3232756" lon="3.1420715">
+                <ele>427.0</ele>
+                <name>92 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3231447" lon="3.1418086">
+                <ele>419.0</ele>
+                <name>93 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3230852" lon="3.1418033">
+                <ele>418.0</ele>
+                <name>94 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3230416" lon="3.1416638">
+                <ele>415.0</ele>
+                <name>95 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3229543" lon="3.1416316">
+                <ele>412.0</ele>
+                <name>96 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3228948" lon="3.14146">
+                <ele>408.0</ele>
+                <name>97 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3228195" lon="3.1415297">
+                <ele>407.0</ele>
+                <name>98 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3226568" lon="3.141417">
+                <ele>401.0</ele>
+                <name>99 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.322514" lon="3.1414278">
+                <ele>398.0</ele>
+                <name>100 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3224387" lon="3.1412507">
+                <ele>394.0</ele>
+                <name>101 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3223078" lon="3.1411649">
+                <ele>388.0</ele>
+                <name>102 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3222404" lon="3.1409933">
+                <ele>385.0</ele>
+                <name>103 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3220659" lon="3.1408538">
+                <ele>379.0</ele>
+                <name>104 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3218794" lon="3.1409128">
+                <ele>373.0</ele>
+                <name>105 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3217446" lon="3.1408323">
+                <ele>369.0</ele>
+                <name>106 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3214907" lon="3.1407197">
+                <ele>360.0</ele>
+                <name>107 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3213916" lon="3.1405748">
+                <ele>356.0</ele>
+                <name>108 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3212885" lon="3.1406177">
+                <ele>353.0</ele>
+                <name>109 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3211893" lon="3.1405963">
+                <ele>351.0</ele>
+                <name>110 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3210544" lon="3.1404354">
+                <ele>345.0</ele>
+                <name>111 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3208879" lon="3.1405105">
+                <ele>342.0</ele>
+                <name>112 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3207094" lon="3.1403012">
+                <ele>335.0</ele>
+                <name>113 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3204079" lon="3.1403871">
+                <ele>328.0</ele>
+                <name>114 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3201501" lon="3.1402154">
+                <ele>320.0</ele>
+                <name>115 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3200628" lon="3.1402154">
+                <ele>318.0</ele>
+                <name>116 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.319924" lon="3.1400867">
+                <ele>315.0</ele>
+                <name>117 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3198487" lon="3.1401403">
+                <ele>315.0</ele>
+                <name>118 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3196979" lon="3.1401081">
+                <ele>315.0</ele>
+                <name>119 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3195194" lon="3.1400277">
+                <ele>314.0</ele>
+                <name>120 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3193965" lon="3.1403656">
+                <ele>311.0</ele>
+                <name>121 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3194044" lon="3.1406446">
+                <ele>310.0</ele>
+                <name>122 Carretera de Sant Pere de Rodes, 17495 Pau, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3192934" lon="3.1407572">
+                <ele>307.0</ele>
+                <name>123 Anglaterra, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3191347" lon="3.1412132">
+                <ele>295.0</ele>
+                <name>124 Anglaterra, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3190514" lon="3.1413956">
+                <ele>291.0</ele>
+                <name>125 Anglaterra, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3189681" lon="3.1419857">
+                <ele>275.0</ele>
+                <name>126 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3187737" lon="3.1421359">
+                <ele>270.0</ele>
+                <name>127 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3187618" lon="3.1422485">
+                <ele>267.0</ele>
+                <name>128 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3186746" lon="3.1422861">
+                <ele>265.0</ele>
+                <name>129 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3186825" lon="3.1424577">
+                <ele>259.0</ele>
+                <name>130 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3186428" lon="3.1425811">
+                <ele>256.0</ele>
+                <name>131 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3183374" lon="3.1427689">
+                <ele>247.0</ele>
+                <name>132 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3183176" lon="3.1429566">
+                <ele>241.0</ele>
+                <name>133 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3181748" lon="3.1430478">
+                <ele>238.0</ele>
+                <name>134 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3179963" lon="3.1432195">
+                <ele>233.0</ele>
+                <name>135 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3174172" lon="3.1439705">
+                <ele>210.0</ele>
+                <name>136 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3172863" lon="3.1440563">
+                <ele>205.0</ele>
+                <name>137 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3171475" lon="3.1440402">
+                <ele>203.0</ele>
+                <name>138 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3170523" lon="3.1440832">
+                <ele>200.0</ele>
+                <name>139 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3169372" lon="3.143933">
+                <ele>202.0</ele>
+                <name>140 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3169134" lon="3.1440617">
+                <ele>198.0</ele>
+                <name>141 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3169491" lon="3.1445069">
+                <ele>191.0</ele>
+                <name>142 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.316842" lon="3.1445177">
+                <ele>188.0</ele>
+                <name>143 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3167944" lon="3.1446089">
+                <ele>186.0</ele>
+                <name>144 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3166953" lon="3.1446357">
+                <ele>183.0</ele>
+                <name>145 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3164533" lon="3.1448825">
+                <ele>173.0</ele>
+                <name>146 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3163264" lon="3.144684">
+                <ele>173.0</ele>
+                <name>147 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3162748" lon="3.144684">
+                <ele>172.0</ele>
+                <name>148 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3161717" lon="3.1450166">
+                <ele>164.0</ele>
+                <name>149 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3160408" lon="3.1451936">
+                <ele>163.0</ele>
+                <name>150 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3159932" lon="3.1453116">
+                <ele>163.0</ele>
+                <name>151 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3158464" lon="3.145317">
+                <ele>159.0</ele>
+                <name>152 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3157274" lon="3.145553">
+                <ele>159.0</ele>
+                <name>153 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3150094" lon="3.1459553">
+                <ele>147.0</ele>
+                <name>154 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3147397" lon="3.1457569">
+                <ele>140.0</ele>
+                <name>155 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3144303" lon="3.1458856">
+                <ele>136.0</ele>
+                <name>156 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3142557" lon="3.1458963">
+                <ele>134.0</ele>
+                <name>157 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3141883" lon="3.1459983">
+                <ele>134.0</ele>
+                <name>158 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3141447" lon="3.1461967">
+                <ele>135.0</ele>
+                <name>159 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3140772" lon="3.146304">
+                <ele>135.0</ele>
+                <name>160 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3139225" lon="3.1463523">
+                <ele>134.0</ele>
+                <name>161 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3139067" lon="3.1464435">
+                <ele>135.0</ele>
+                <name>162 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3138829" lon="3.1466313">
+                <ele>137.0</ele>
+                <name>163 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.313867" lon="3.1466795">
+                <ele>138.0</ele>
+                <name>164 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3136528" lon="3.1467654">
+                <ele>137.0</ele>
+                <name>165 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3134346" lon="3.1470658">
+                <ele>141.0</ele>
+                <name>166 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3133315" lon="3.1471087">
+                <ele>141.0</ele>
+                <name>167 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3133116" lon="3.1472106">
+                <ele>143.0</ele>
+                <name>168 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3129506" lon="3.147452">
+                <ele>149.0</ele>
+                <name>169 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3126928" lon="3.1474627">
+                <ele>151.0</ele>
+                <name>170 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3125738" lon="3.1475271">
+                <ele>154.0</ele>
+                <name>171 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3124151" lon="3.1474413">
+                <ele>153.0</ele>
+                <name>172 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3122485" lon="3.1474359">
+                <ele>154.0</ele>
+                <name>173 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3121255" lon="3.1473394">
+                <ele>153.0</ele>
+                <name>174 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.311947" lon="3.1476237">
+                <ele>159.0</ele>
+                <name>175 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.311828" lon="3.1478865">
+                <ele>163.0</ele>
+                <name>176 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3116495" lon="3.1480689">
+                <ele>165.0</ele>
+                <name>177 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3113282" lon="3.1481226">
+                <ele>158.0</ele>
+                <name>178 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.311106" lon="3.1483264">
+                <ele>155.0</ele>
+                <name>179 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3108125" lon="3.148321">
+                <ele>148.0</ele>
+                <name>180 Camí del Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3101063" lon="3.1487234">
+                <ele>130.0</ele>
+                <name>181 Carrer Ciutat, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3098485" lon="3.1487287">
+                <ele>124.0</ele>
+                <name>182 Carrer Ciutat, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3094438" lon="3.1486268">
+                <ele>115.0</ele>
+                <name>183 Carrer de la Roja, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3093248" lon="3.1486912">
+                <ele>113.0</ele>
+                <name>184 Carrer de la Roja, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3092534" lon="3.1488629">
+                <ele>112.0</ele>
+                <name>185 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3092113" lon="3.1489802">
+                <ele>112.0</ele>
+                <name>186 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3091403" lon="3.1493671">
+                <ele>112.0</ele>
+                <name>187 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3090709" lon="3.149636">
+                <ele>113.0</ele>
+                <name>188 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3090104" lon="3.1496414">
+                <ele>112.0</ele>
+                <name>189 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3089648" lon="3.1495153">
+                <ele>111.0</ele>
+                <name>190 Carrer de Mas Ventós, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3089013" lon="3.1493524">
+                <ele>110.0</ele>
+                <name>191 Carrer Nou, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3088641" lon="3.1492759">
+                <ele>110.0</ele>
+                <name>192 Carrer els Quintans, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3088835" lon="3.1492424">
+                <ele>110.0</ele>
+                <name>193 Carrer els Quintans, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.308878" lon="3.1491545">
+                <ele>109.0</ele>
+                <name>194 Carrer els Quintans, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.308823" lon="3.149005">
+                <ele>108.0</ele>
+                <name>195 Carrer els Quintans, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+            <trkpt lat="42.3087193" lon="3.1488273">
+                <ele>107.0</ele>
+                <name>196 Carrer els Quintans, 17495 Palau-saverdera, Catalunya, España</name>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>

@@ -1,0 +1,12 @@
+{
+  "font": "curses.cat",
+  "anys": [
+    { "any": 2026, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2026" },
+    { "any": 2025, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2025" },
+    { "any": 2024, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2024" },
+    { "any": 2023, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcodelemporda2023" },
+    { "any": 2022, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2022" },
+    { "any": 2020, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2020" },
+    { "any": 2019, "url": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2019" }
+  ]
+}

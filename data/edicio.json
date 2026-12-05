@@ -1,0 +1,72 @@
+{
+  "any": 2027,
+  "nom": "Trail Balcó de l'Empordà",
+  "lema": "Verdera en estat pur",
+  "lloc": "Palau-saverdera",
+  "puntDeSortida": "Font Mallola",
+  "dies": ["2027-02-20", "2027-02-21"],
+  "inscripcions": null,
+  "tancamentInscripcions": "2027-02-19",
+  "organitza": {
+    "nom": "Associació Excursionista Balcó de l'Empordà",
+    "correu": "aebalcoemporda@gmail.com",
+    "instagram": "https://www.instagram.com/balcodelemporda_associacio/",
+    "facebook": "https://www.facebook.com/Assoc.ExcursionistaBalcoEmporda/"
+  },
+  "samarreta": {
+    "text": "Samarreta commemorativa opcional",
+    "online": 5,
+    "presencial": 10,
+    "tallaAssegurada": "2027-02-10"
+  },
+  "novetats": [
+    {
+      "titol": "Recorreguts nous",
+      "text": "La Trail fa 19 km i 1.500 m de desnivell positiu. L'Exprés estrena traçat: 12 km i 900 m+, amb pujada fins a Sant Pere de Rodes."
+    },
+    {
+      "titol": "Sense gots",
+      "text": "No hi haurà gots als avituallaments. Porta el teu got reutilitzable o el teu bidó."
+    }
+  ],
+  "parcNatural": {
+    "titol": "Dins del Parc Natural del Cap de Creus",
+    "text": "La cursa transcorre en gran manera, dins dels límits del Parc Natural de Cap de Creus. Es tracta d’un lloc privilegiat amb elevats valors naturals i culturals. Acull hàbitats fràgils i espècies de flora i fauna protegides per llei i que poden veure's afectades pel trepig de persones fora de les zones habilitades. Per aquest motiu, és molt important seguir sempre els itineraris senyalitzats i no sortir dels camins establerts. Caminar o córrer fora dels recorreguts marcats, a més de provocar la degradació de la vegetació, també implica un increment de l'erosió del sòl i molèsties a la fauna. Respectar els itineraris és una manera senzilla però fonamental de gaudir de l'entorn i contribuir a la seva conservació i biodiversitat.",
+    "font": "Text facilitat pel Parc Natural del Cap de Creus"
+  },
+  "circuit": null,
+  "programa": [
+    { "dia": "2027-02-20", "hora": "10:00", "text": "Curses infantils (programa a part del Consell Esportiu de l'Alt Empordà)", "lloc": "Mas Cusí" },
+    { "dia": "2027-02-20", "hora": "12:00", "text": "Entrega de premis de les curses infantils", "lloc": "Mas Cusí" },
+    { "dia": "2027-02-20", "hora": "18:00", "fins": "20:00", "text": "Recollida de dorsals i inscripcions presencials", "lloc": "Soterrani del Centre Cívic" },
+    { "dia": "2027-02-21", "hora": "08:00", "text": "Obertura de la zona de sortida i arribada", "lloc": "Font Mallola" },
+    { "dia": "2027-02-21", "hora": "08:00", "fins": "08:55", "text": "Recollida de dorsals i inscripcions de darrera hora, amb preferència per a la Trail i l'Exprés", "lloc": "Font Mallola" },
+    { "dia": "2027-02-21", "hora": "09:00", "text": "Sortida de la Trail i l'Exprés", "lloc": "Font Mallola", "destacat": true },
+    { "dia": "2027-02-21", "hora": "09:05", "fins": "09:25", "text": "Recollida de dorsals i inscripcions de darrera hora, amb preferència per a la Mini", "lloc": "Font Mallola" },
+    { "dia": "2027-02-21", "hora": "09:30", "text": "Sortida de la Mini", "lloc": "Font Mallola", "destacat": true },
+    { "dia": "2027-02-21", "hora": "09:35", "fins": "09:55", "text": "Recollida de dorsals i inscripcions de darrera hora de la Marxa", "lloc": "Font Mallola" },
+    { "dia": "2027-02-21", "hora": "10:00", "text": "Sortida de la Marxa", "lloc": "Font Mallola", "destacat": true },
+    { "dia": "2027-02-21", "hora": "10:00", "text": "Previsió d'arribada dels primers classificats de l'Exprés" },
+    { "dia": "2027-02-21", "hora": "10:40", "text": "Previsió d'arribada dels primers de la Mini" },
+    { "dia": "2027-02-21", "hora": "11:00", "text": "Previsió d'arribada dels primers classificats de la Trail" },
+    { "dia": "2027-02-21", "hora": "12:00", "text": "Entrega de premis (pot variar segons l'arribada dels participants)" },
+    { "dia": "2027-02-21", "hora": "14:00", "text": "Tancament de la línia d'arribada" }
+  ],
+  "avisPluja": "Si plou, els dorsals del diumenge es lliuren al Centre Cívic.",
+  "infoPractica": [
+    {
+      "titol": "Recollida de dorsals",
+      "text": "Dissabte, al soterrani del Centre Cívic. Diumenge, a la Font Mallola. Cal dur un document d'identificació.",
+      "enllacos": [
+        { "text": "Centre Cívic al mapa", "url": "https://maps.app.goo.gl/fYAw8vGUbUsYg6cc8" },
+        { "text": "Font Mallola al mapa", "url": "https://maps.app.goo.gl/tkPaK1bhFt6erNuK9" }
+      ]
+    },
+    { "titol": "Aparcament", "text": "Hi ha zones d'aparcament a menys de 5 minuts a peu de la sortida." },
+    { "titol": "Dutxes i lavabos", "text": "Al soterrani del Centre Cívic. No podem assegurar aigua calenta per a tothom." },
+    { "titol": "Guarda-roba i guarda-claus", "text": "A la zona de sortida i arribada, al costat de l'avituallament. Si deixeu roba, dueu-la dins d'una bossa." },
+    { "titol": "Servei mèdic", "text": "Hi haurà una ambulància amb tècnics sanitaris a la zona de sortida i arribada, i farmacioles als avituallaments." },
+    { "titol": "Marcatge", "text": "Cada recorregut té cintes d'un color diferent. En els punts conflictius es reforçarà la senyalització." }
+  ],
+  "avisAvituallaments": "No hi haurà gots als avituallaments. Hi pot haver petites variacions segons la disponibilitat de producte."
+}

@@ -1,0 +1,20 @@
+{
+  "grups": [
+    {
+      "titol": "Organitzen",
+      "entitats": [
+        { "nom": "Associació Excursionista Balcó de l'Empordà", "logo": "img/logo-aebe.png", "url": "https://www.instagram.com/balcodelemporda_associacio/" },
+        { "nom": "Associació Cultural i Recreativa El Fitó", "logo": "img/entitats/fito.png" }
+      ]
+    },
+    {
+      "titol": "Col·laboren",
+      "entitats": [
+        { "nom": "Ajuntament de Palau-saverdera", "logo": "img/entitats/ajuntament-palau-saverdera.png" },
+        { "nom": "Parc Natural del Cap de Creus", "logo": "img/entitats/parc-natural-cap-de-creus.png" },
+        { "nom": "Ajuntament del Port de la Selva", "logo": "img/entitats/escut-port-de-la-selva.svg", "credit": "Escut del Port de la Selva: Wikimedia Commons, CC BY-SA 3.0" },
+        { "nom": "Ajuntament de Pau", "logo": "img/entitats/escut-pau.svg", "credit": "Escut de Pau: Wikimedia Commons, CC BY 3.0" }
+      ]
+    }
+  ]
+}

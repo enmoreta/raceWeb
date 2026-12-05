@@ -1,0 +1,3468 @@
+{
+ "any": 2020,
+ "font": "https://www.curses.cat/classificacions/classifica.php?url=balcoemporda2020",
+ "curses": [
+  {
+   "slug": "marxa",
+   "nom": "MARXA",
+   "files": [
+    {
+     "pos": 1,
+     "nom": "MONTES DELCLÓS, ANIOL",
+     "temps": "00:33:43",
+     "sexe": "M",
+     "posSexe": 1,
+     "cat": "ABS",
+     "posCat": 1,
+     "club": ""
+    },
+    {
+     "pos": 2,
+     "nom": "GARCIA SÁNCHEZ, DAVID",
+     "temps": "00:38:41",
+     "sexe": "M",
+     "posSexe": 2,
+     "cat": "ABS",
+     "posCat": 2,
+     "club": ""
+    },
+    {
+     "pos": 3,
+     "nom": "ESCOLAR, JONATAN",
+     "temps": "00:41:03",
+     "sexe": "M",
+     "posSexe": 3,
+     "cat": "ABS",
+     "posCat": 3,
+     "club": ""
+    },
+    {
+     "pos": 4,
+     "nom": "DOMÈNECH RODRÍGUEZ, XAVIER",
+     "temps": "00:41:06",
+     "sexe": "M",
+     "posSexe": 4,
+     "cat": "ABS",
+     "posCat": 4,
+     "club": ""
+    },
+    {
+     "pos": 5,
+     "nom": "TURRO, XAVIER",
+     "temps": "00:43:32",
+     "sexe": "M",
+     "posSexe": 5,
+     "cat": "ABS",
+     "posCat": 5,
+     "club": ""
+    },
+    {
+     "pos": 6,
+     "nom": "BATLLE GONZALEZ, MARC",
+     "temps": "00:43:33",
+     "sexe": "M",
+     "posSexe": 6,
+     "cat": "ABS",
+     "posCat": 6,
+     "club": ""
+    },
+    {
+     "pos": 7,
+     "nom": "SERRA TURRÀ, MIQUEL",
+     "temps": "00:44:01",
+     "sexe": "M",
+     "posSexe": 7,
+     "cat": "ABS",
+     "posCat": 7,
+     "club": ""
+    },
+    {
+     "pos": 8,
+     "nom": "CASELLAS ROMERO, XAVI",
+     "temps": "00:44:20",
+     "sexe": "M",
+     "posSexe": 8,
+     "cat": "ABS",
+     "posCat": 8,
+     "club": ""
+    },
+    {
+     "pos": 9,
+     "nom": "SERRANO BOLIVAR, XAVIER",
+     "temps": "00:46:45",
+     "sexe": "M",
+     "posSexe": 9,
+     "cat": "ABS",
+     "posCat": 9,
+     "club": ""
+    },
+    {
+     "pos": 10,
+     "nom": "FERNANDEZ PEREZ, ADRIA",
+     "temps": "00:47:22",
+     "sexe": "M",
+     "posSexe": 10,
+     "cat": "ABS",
+     "posCat": 10,
+     "club": ""
+    },
+    {
+     "pos": 11,
+     "nom": "COLOMER HERNANDEZ, PAU",
+     "temps": "00:47:32",
+     "sexe": "M",
+     "posSexe": 11,
+     "cat": "ABS",
+     "posCat": 11,
+     "club": ""
+    },
+    {
+     "pos": 12,
+     "nom": "VICO POT, NIL",
+     "temps": "00:47:49",
+     "sexe": "M",
+     "posSexe": 12,
+     "cat": "ABS",
+     "posCat": 12,
+     "club": ""
+    },
+    {
+     "pos": 13,
+     "nom": "SOLER, XAVIER",
+     "temps": "00:49:07",
+     "sexe": "M",
+     "posSexe": 13,
+     "cat": "ABS",
+     "posCat": 13,
+     "club": ""
+    },
+    {
+     "pos": 14,
+     "nom": "QUINTANS SANS, LEANDRO",
+     "temps": "00:49:21",
+     "sexe": "M",
+     "posSexe": 14,
+     "cat": "ABS",
+     "posCat": 14,
+     "club": ""
+    },
+    {
+     "pos": 15,
+     "nom": "LÓPEZ PÉREZ , RUBÉN",
+     "temps": "00:49:28",
+     "sexe": "M",
+     "posSexe": 15,
+     "cat": "ABS",
+     "posCat": 15,
+     "club": ""
+    },
+    {
+     "pos": 16,
+     "nom": "DONAT GIRO, MANEL",
+     "temps": "00:49:38",
+     "sexe": "M",
+     "posSexe": 16,
+     "cat": "ABS",
+     "posCat": 16,
+     "club": ""
+    },
+    {
+     "pos": 17,
+     "nom": "OSUNA CAMPSOLINAS, MARC",
+     "temps": "00:50:23",
+     "sexe": "M",
+     "posSexe": 17,
+     "cat": "ABS",
+     "posCat": 17,
+     "club": ""
+    },
+    {
+     "pos": 18,
+     "nom": "BALL.LLOSERA TURRÀ, DAVID",
+     "temps": "00:51:05",
+     "sexe": "M",
+     "posSexe": 18,
+     "cat": "ABS",
+     "posCat": 18,
+     "club": ""
+    },
+    {
+     "pos": 19,
+     "nom": "AYTER CODERCH, MARINA",
+     "temps": "00:52:03",
+     "sexe": "F",
+     "posSexe": 1,
+     "cat": "ABS",
+     "posCat": 1,
+     "club": ""
+    },
+    {
+     "pos": 20,
+     "nom": "AYTER OLIVERAS, JOAN",
+     "temps": "00:52:04",
+     "sexe": "M",
+     "posSexe": 19,
+     "cat": "ABS",
+     "posCat": 19,
+     "club": ""
+    },
+    {
+     "pos": 21,
+     "nom": "SERRANO PASTOR, ISAAC",
+     "temps": "00:52:21",
+     "sexe": "M",
+     "posSexe": 20,
+     "cat": "ABS",
+     "posCat": 20,
+     "club": ""
+    },
+    {
+     "pos": 22,
+     "nom": "CAOPRISTAN, DAVID",
+     "temps": "00:52:31",
+     "sexe": "M",
+     "posSexe": 21,
+     "cat": "ABS",
+     "posCat": 21,
+     "club": ""
+    },
+    {
+     "pos": 23,
+     "nom": "GALVEZ, XAVI",
+     "temps": "00:52:33",
+     "sexe": "M",
+     "posSexe": 22,
+     "cat": "ABS",
+     "posCat": 22,
+     "club": ""
+    },
+    {
+     "pos": 24,
+     "nom": "FERNANDEZ DIAZ, JONATHAN",
+     "temps": "00:53:22",
+     "sexe": "M",
+     "posSexe": 23,
+     "cat": "ABS",
+     "posCat": 23,
+     "club": ""
+    },
+    {
+     "pos": 25,
+     "nom": "NOBLEJAS DAUNIS, JORDI",
+     "temps": "00:53:34",
+     "sexe": "M",
+     "posSexe": 24,
+     "cat": "ABS",
+     "posCat": 24,
+     "club": ""
+    },
+    {
+     "pos": 26,
+     "nom": "BENABID ALONSO, SAADDIN",
+     "temps": "00:54:19",
+     "sexe": "M",
+     "posSexe": 25,
+     "cat": "ABS",
+     "posCat": 25,
+     "club": ""
+    },
+    {
+     "pos": 27,
+     "nom": "MOTERA, JORDI",
+     "temps": "00:54:19",
+     "sexe": "M",
+     "posSexe": 26,
+     "cat": "ABS",
+     "posCat": 26,
+     "club": ""
+    },
+    {
+     "pos": 28,
+     "nom": "ABAD AYATS, DAVID",
+     "temps": "00:54:58",
+     "sexe": "M",
+     "posSexe": 27,
+     "cat": "ABS",
+     "posCat": 27,
+     "club": ""
+    },
+    {
+     "pos": 29,
+     "nom": "GRAU, TOMAS",
+     "temps": "00:56:27",
+     "sexe": "M",
+     "posSexe": 28,
+     "cat": "ABS",
+     "posCat": 28,
+     "club": ""
+    },
+    {
+     "pos": 30,
+     "nom": "ULLASTRE JUANOLA, PERE",
+     "temps": "00:56:34",
+     "sexe": "M",
+     "posSexe": 29,
+     "cat": "ABS",
+     "posCat": 29,
+     "club": ""
+    },
+    {
+     "pos": 31,
+     "nom": "AGUILERA FERRER, ÀLEX",
+     "temps": "00:56:42",
+     "sexe": "M",
+     "posSexe": 30,
+     "cat": "ABS",
+     "posCat": 30,
+     "club": ""
+    },
+    {
+     "pos": 32,
+     "nom": "NAJES VIÑAS, POL",
+     "temps": "00:56:48",
+     "sexe": "M",
+     "posSexe": 31,
+     "cat": "ABS",
+     "posCat": 31,
+     "club": ""
+    },
+    {
+     "pos": 33,
+     "nom": "VELASCO TOMAS, DOLORS",
+     "temps": "00:56:54",
+     "sexe": "F",
+     "posSexe": 2,
+     "cat": "ABS",
+     "posCat": 2,
+     "club": ""
+    },
+    {
+     "pos": 34,
+     "nom": "APARICIO GUIRAO, JORDI",
+     "temps": "00:57:20",
+     "sexe": "M",
+     "posSexe": 32,
+     "cat": "ABS",
+     "posCat": 32,
+     "club": ""
+    },
+    {
+     "pos": 35,
+     "nom": "ALONSO SERRADELL, JOFRE",
+     "temps": "00:57:33",
+     "sexe": "M",
+     "posSexe": 33,
+     "cat": "ABS",
+     "posCat": 33,
+     "club": ""
+    },
+    {
+     "pos": 36,
+     "nom": "JOVÉ MERCÉ, ADRIÀ",
+     "temps": "00:57:43",
+     "sexe": "M",
+     "posSexe": 34,
+     "cat": "ABS",
+     "posCat": 34,
+     "club": ""
+    },
+    {
+     "pos": 37,
+     "nom": "JOVÉ MUÑOZ, DAVID",
+     "temps": "00:57:44",
+     "sexe": "M",
+     "posSexe": 35,
+     "cat": "ABS",
+     "posCat": 35,
+     "club": ""
+    },
+    {
+     "pos": 38,
+     "nom": "QUESADA BARCELÓ, ISAAC",
+     "temps": "00:57:54",
+     "sexe": "M",
+     "posSexe": 36,
+     "cat": "ABS",
+     "posCat": 36,
+     "club": ""
+    },
+    {
+     "pos": 39,
+     "nom": "KURATLE, ROLF",
+     "temps": "00:58:02",
+     "sexe": "M",
+     "posSexe": 37,
+     "cat": "ABS",
+     "posCat": 37,
+     "club": ""
+    },
+    {
+     "pos": 40,
+     "nom": "KURATLE, MARINA",
+     "temps": "00:58:02",
+     "sexe": "F",
+     "posSexe": 3,
+     "cat": "ABS",
+     "posCat": 3,
+     "club": ""
+    },
+    {
+     "pos": 41,
+     "nom": "GUERRA FONOLLERAS, JOAN",
+     "temps": "00:58:05",
+     "sexe": "M",
+     "posSexe": 38,
+     "cat": "ABS",
+     "posCat": 38,
+     "club": ""
+    },
+    {
+     "pos": 42,
+     "nom": "COROMINAS, ERIK",
+     "temps": "00:58:10",
+     "sexe": "M",
+     "posSexe": 39,
+     "cat": "ABS",
+     "posCat": 39,
+     "club": ""
+    },
+    {
+     "pos": 43,
+     "nom": "MARTIN, XAVIER",
+     "temps": "00:58:11",
+     "sexe": "M",
+     "posSexe": 40,
+     "cat": "ABS",
+     "posCat": 40,
+     "club": ""
+    },
+    {
+     "pos": 44,
+     "nom": "SERRAT FRIGOLA, MARTA",
+     "temps": "00:58:12",
+     "sexe": "F",
+     "posSexe": 4,
+     "cat": "ABS",
+     "posCat": 4,
+     "club": ""
+    },
+    {
+     "pos": 45,
+     "nom": "IBAÑEZ, DANIEL",
+     "temps": "00:59:02",
+     "sexe": "M",
+     "posSexe": 41,
+     "cat": "ABS",
+     "posCat": 41,
+     "club": ""
+    },
+    {
+     "pos": 46,
+     "nom": "PAL BALAZ, ANDREA",
+     "temps": "00:59:37",
+     "sexe": "F",
+     "posSexe": 5,
+     "cat": "ABS",
+     "posCat": 5,
+     "club": ""
+    },
+    {
+     "pos": 47,
+     "nom": "FELIP RIBAS, SERGI",
+     "temps": "00:59:37",
+     "sexe": "M",
+     "posSexe": 42,
+     "cat": "ABS",
+     "posCat": 42,
+     "club": ""
+    },
+    {
+     "pos": 48,
+     "nom": "ZARAGOZA I GIRO, JOAN",
+     "temps": "01:00:04",
+     "sexe": "M",
+     "posSexe": 43,
+     "cat": "ABS",
+     "posCat": 43,
+     "club": ""
+    },
+    {
+     "pos": 49,
+     "nom": "PEÑA RUBIO, CAROLINA",
+     "temps": "01:00:05",
+     "sexe": "F",
+     "posSexe": 6,
+     "cat": "ABS",
+     "posCat": 6,
+     "club": ""
+    },
+    {
+     "pos": 50,
+     "nom": "GALI REDONDO, PILAR",
+     "temps": "01:00:57",
+     "sexe": "F",
+     "posSexe": 7,
+     "cat": "ABS",
+     "posCat": 7,
+     "club": ""
+    },
+    {
+     "pos": 51,
+     "nom": "TEJADA SERRA, ROSA",
+     "temps": "01:01:05",
+     "sexe": "F",
+     "posSexe": 8,
+     "cat": "ABS",
+     "posCat": 8,
+     "club": ""
+    },
+    {
+     "pos": 52,
+     "nom": "PELLISSIER CASTILLO, NEIL",
+     "temps": "01:01:08",
+     "sexe": "M",
+     "posSexe": 44,
+     "cat": "ABS",
+     "posCat": 45,
+     "club": ""
+    },
+    {
+     "pos": 53,
+     "nom": "PELLISSIER, DANIEL",
+     "temps": "01:01:08",
+     "sexe": "M",
+     "posSexe": 45,
+     "cat": "ABS",
+     "posCat": 44,
+     "club": ""
+    },
+    {
+     "pos": 54,
+     "nom": "LOPEZ RACIMO, ROGER",
+     "temps": "01:02:39",
+     "sexe": "M",
+     "posSexe": 46,
+     "cat": "ABS",
+     "posCat": 46,
+     "club": ""
+    },
+    {
+     "pos": 55,
+     "nom": "APONTE, LUISA",
+     "temps": "01:02:51",
+     "sexe": "F",
+     "posSexe": 9,
+     "cat": "ABS",
+     "posCat": 9,
+     "club": ""
+    },
+    {
+     "pos": 56,
+     "nom": "AVILES, JANETH",
+     "temps": "01:02:52",
+     "sexe": "F",
+     "posSexe": 10,
+     "cat": "ABS",
+     "posCat": 10,
+     "club": ""
+    },
+    {
+     "pos": 57,
+     "nom": "YMBERT MARTÍNEZ, PERE",
+     "temps": "01:03:04",
+     "sexe": "M",
+     "posSexe": 47,
+     "cat": "ABS",
+     "posCat": 47,
+     "club": ""
+    },
+    {
+     "pos": 58,
+     "nom": "CEPERO, TOM",
+     "temps": "01:04:04",
+     "sexe": "M",
+     "posSexe": 48,
+     "cat": "ABS",
+     "posCat": 48,
+     "club": ""
+    },
+    {
+     "pos": 59,
+     "nom": "PI LOPEZ, ALEIX",
+     "temps": "01:04:10",
+     "sexe": "M",
+     "posSexe": 49,
+     "cat": "ABS",
+     "posCat": 49,
+     "club": ""
+    },
+    {
+     "pos": 60,
+     "nom": "ALONSO SERRADELL, QUIRZE",
+     "temps": "01:04:11",
+     "sexe": "M",
+     "posSexe": 50,
+     "cat": "ABS",
+     "posCat": 50,
+     "club": ""
+    },
+    {
+     "pos": 61,
+     "nom": "CEPERO, EDDYY",
+     "temps": "01:05:13",
+     "sexe": "M",
+     "posSexe": 51,
+     "cat": "ABS",
+     "posCat": 52,
+     "club": ""
+    },
+    {
+     "pos": 62,
+     "nom": "NAEF GALI, MARC",
+     "temps": "01:05:13",
+     "sexe": "M",
+     "posSexe": 52,
+     "cat": "ABS",
+     "posCat": 51,
+     "club": ""
+    },
+    {
+     "pos": 63,
+     "nom": "LAITA, PAU",
+     "temps": "01:05:50",
+     "sexe": "M",
+     "posSexe": 53,
+     "cat": "ABS",
+     "posCat": 53,
+     "club": ""
+    },
+    {
+     "pos": 64,
+     "nom": "LAITA, JAVIER",
+     "temps": "01:05:51",
+     "sexe": "M",
+     "posSexe": 54,
+     "cat": "ABS",
+     "posCat": 54,
+     "club": ""
+    },
+    {
+     "pos": 65,
+     "nom": "PORTERIAS, MONTSERRAT",
+     "temps": "01:06:20",
+     "sexe": "F",
+     "posSexe": 11,
+     "cat": "ABS",
+     "posCat": 11,
+     "club": ""
+    },
+    {
+     "pos": 66,
+     "nom": "JEAN-PHILIPPE , PERA",
+     "temps": "01:06:21",
+     "sexe": "M",
+     "posSexe": 55,
+     "cat": "ABS",
+     "posCat": 55,
+     "club": ""
+    },
+    {
+     "pos": 67,
+     "nom": "RODRÍGUEZ GUISADO, MERCE",
+     "temps": "01:06:29",
+     "sexe": "F",
+     "posSexe": 12,
+     "cat": "ABS",
+     "posCat": 12,
+     "club": ""
+    },
+    {
+     "pos": 68,
+     "nom": "CARRERAS BARCELO, LAIA",
+     "temps": "01:06:35",
+     "sexe": "F",
+     "posSexe": 13,
+     "cat": "ABS",
+     "posCat": 13,
+     "club": ""
+    },
+    {
+     "pos": 69,
+     "nom": "MORET SALA, CESC",
+     "temps": "01:06:36",
+     "sexe": "M",
+     "posSexe": 56,
+     "cat": "ABS",
+     "posCat": 56,
+     "club": ""
+    },
+    {
+     "pos": 70,
+     "nom": "CORCOLL POL, JORDI",
+     "temps": "01:06:46",
+     "sexe": "M",
+     "posSexe": 57,
+     "cat": "ABS",
+     "posCat": 57,
+     "club": ""
+    },
+    {
+     "pos": 71,
+     "nom": "ABELLA CASAMIQUELA, JOAN",
+     "temps": "01:06:54",
+     "sexe": "M",
+     "posSexe": 58,
+     "cat": "ABS",
+     "posCat": 58,
+     "club": ""
+    },
+    {
+     "pos": 72,
+     "nom": "ABELLA, JOAN",
+     "temps": "01:06:55",
+     "sexe": "M",
+     "posSexe": 59,
+     "cat": "ABS",
+     "posCat": 59,
+     "club": ""
+    },
+    {
+     "pos": 73,
+     "nom": "NAVARRO SEGURA, NIEVES",
+     "temps": "01:07:23",
+     "sexe": "F",
+     "posSexe": 14,
+     "cat": "ABS",
+     "posCat": 14,
+     "club": ""
+    },
+    {
+     "pos": 74,
+     "nom": "CASTILLO MARIN, LIDIA",
+     "temps": "01:08:16",
+     "sexe": "F",
+     "posSexe": 15,
+     "cat": "ABS",
+     "posCat": 15,
+     "club": ""
+    },
+    {
+     "pos": 75,
+     "nom": "MEDRANO, LORENA",
+     "temps": "01:08:31",
+     "sexe": "F",
+     "posSexe": 16,
+     "cat": "ABS",
+     "posCat": 16,
+     "club": ""
+    },
+    {
+     "pos": 76,
+     "nom": "GAEF GALI, ELENA",
+     "temps": "01:09:09",
+     "sexe": "F",
+     "posSexe": 17,
+     "cat": "ABS",
+     "posCat": 17,
+     "club": ""
+    },
+    {
+     "pos": 77,
+     "nom": "NAEF, TOM",
+     "temps": "01:09:09",
+     "sexe": "M",
+     "posSexe": 60,
+     "cat": "ABS",
+     "posCat": 60,
+     "club": ""
+    },
+    {
+     "pos": 78,
+     "nom": "QUERA CODERCH, LIDIA",
+     "temps": "01:09:12",
+     "sexe": "F",
+     "posSexe": 18,
+     "cat": "ABS",
+     "posCat": 18,
+     "club": ""
+    },
+    {
+     "pos": 79,
+     "nom": "QUERA CODERCH, BETH",
+     "temps": "01:09:22",
+     "sexe": "F",
+     "posSexe": 19,
+     "cat": "ABS",
+     "posCat": 19,
+     "club": ""
+    },
+    {
+     "pos": 80,
+     "nom": ", ESTEVA",
+     "temps": "01:09:27",
+     "sexe": "M",
+     "posSexe": 61,
+     "cat": "ABS",
+     "posCat": 61,
+     "club": ""
+    },
+    {
+     "pos": 81,
+     "nom": "LORSCHEIDER, GWENAËLLE",
+     "temps": "01:09:35",
+     "sexe": "F",
+     "posSexe": 20,
+     "cat": "ABS",
+     "posCat": 20,
+     "club": ""
+    },
+    {
+     "pos": 82,
+     "nom": "STEALL, IAMSIN",
+     "temps": "01:09:37",
+     "sexe": "F",
+     "posSexe": 21,
+     "cat": "ABS",
+     "posCat": 21,
+     "club": ""
+    },
+    {
+     "pos": 83,
+     "nom": "QUILES MOLINA, ANA",
+     "temps": "01:10:10",
+     "sexe": "F",
+     "posSexe": 22,
+     "cat": "ABS",
+     "posCat": 22,
+     "club": ""
+    },
+    {
+     "pos": 84,
+     "nom": "RODRÍGUEZ GALVÍN, VANE",
+     "temps": "01:10:11",
+     "sexe": "F",
+     "posSexe": 23,
+     "cat": "ABS",
+     "posCat": 23,
+     "club": ""
+    },
+    {
+     "pos": 85,
+     "nom": "SÁNCHEZ BERNARDO, JORDI",
+     "temps": "01:10:13",
+     "sexe": "M",
+     "posSexe": 62,
+     "cat": "ABS",
+     "posCat": 62,
+     "club": ""
+    },
+    {
+     "pos": 86,
+     "nom": "BAÑOS, TAMAR",
+     "temps": "01:10:15",
+     "sexe": "F",
+     "posSexe": 24,
+     "cat": "ABS",
+     "posCat": 24,
+     "club": ""
+    },
+    {
+     "pos": 87,
+     "nom": "COLOMER BARBA, JOAN ENRIC",
+     "temps": "01:11:41",
+     "sexe": "M",
+     "posSexe": 63,
+     "cat": "ABS",
+     "posCat": 63,
+     "club": ""
+    },
+    {
+     "pos": 88,
+     "nom": "MONER MATABOSCH, ODETTE",
+     "temps": "01:11:59",
+     "sexe": "F",
+     "posSexe": 25,
+     "cat": "ABS",
+     "posCat": 25,
+     "club": ""
+    },
+    {
+     "pos": 89,
+     "nom": "MIR CARTILLO, CARLOS",
+     "temps": "01:14:28",
+     "sexe": "M",
+     "posSexe": 64,
+     "cat": "ABS",
+     "posCat": 64,
+     "club": ""
+    },
+    {
+     "pos": 90,
+     "nom": "TRIGUERO MARTINEZ, LUCIA",
+     "temps": "01:14:33",
+     "sexe": "F",
+     "posSexe": 26,
+     "cat": "ABS",
+     "posCat": 26,
+     "club": ""
+    },
+    {
+     "pos": 91,
+     "nom": "DZIUBA, BENOIT",
+     "temps": "01:14:58",
+     "sexe": "M",
+     "posSexe": 65,
+     "cat": "ABS",
+     "posCat": 65,
+     "club": ""
+    },
+    {
+     "pos": 92,
+     "nom": "FONT LÓPEZ, EVA",
+     "temps": "01:15:03",
+     "sexe": "F",
+     "posSexe": 27,
+     "cat": "ABS",
+     "posCat": 27,
+     "club": ""
+    },
+    {
+     "pos": 93,
+     "nom": "PIÑOL SUMALLA, MARIA TERESA",
+     "temps": "01:15:24",
+     "sexe": "F",
+     "posSexe": 28,
+     "cat": "ABS",
+     "posCat": 28,
+     "club": ""
+    },
+    {
+     "pos": 94,
+     "nom": "GUERRA, FRANK",
+     "temps": "01:15:25",
+     "sexe": "M",
+     "posSexe": 66,
+     "cat": "ABS",
+     "posCat": 66,
+     "club": ""
+    },
+    {
+     "pos": 95,
+     "nom": "RUBIO TUBAU, EDUARD",
+     "temps": "01:15:28",
+     "sexe": "M",
+     "posSexe": 67,
+     "cat": "ABS",
+     "posCat": 67,
+     "club": ""
+    },
+    {
+     "pos": 96,
+     "nom": "TIÓ MOLERO, XAVIER",
+     "temps": "01:15:29",
+     "sexe": "M",
+     "posSexe": 68,
+     "cat": "ABS",
+     "posCat": 68,
+     "club": ""
+    },
+    {
+     "pos": 97,
+     "nom": "AYATS GRATACOS, ANNA",
+     "temps": "01:16:28",
+     "sexe": "F",
+     "posSexe": 29,
+     "cat": "ABS",
+     "posCat": 29,
+     "club": ""
+    },
+    {
+     "pos": 98,
+     "nom": "MONTORO GONZALEZ, IKER",
+     "temps": "01:17:09",
+     "sexe": "M",
+     "posSexe": 69,
+     "cat": "ABS",
+     "posCat": 69,
+     "club": ""
+    },
+    {
+     "pos": 99,
+     "nom": "COLL PUJOLAR, LLUÍS",
+     "temps": "01:20:21",
+     "sexe": "M",
+     "posSexe": 70,
+     "cat": "ABS",
+     "posCat": 70,
+     "club": ""
+    },
+    {
+     "pos": 100,
+     "nom": "PEREZ, ESTEFI",
+     "temps": "01:20:34",
+     "sexe": "F",
+     "posSexe": 30,
+     "cat": "ABS",
+     "posCat": 30,
+     "club": ""
+    },
+    {
+     "pos": 101,
+     "nom": "PÉREZ ORTEGA, CAROLINA",
+     "temps": "01:20:35",
+     "sexe": "F",
+     "posSexe": 31,
+     "cat": "ABS",
+     "posCat": 31,
+     "club": ""
+    },
+    {
+     "pos": 102,
+     "nom": "VICO POT, ARIADNA",
+     "temps": "01:22:56",
+     "sexe": "F",
+     "posSexe": 32,
+     "cat": "ABS",
+     "posCat": 32,
+     "club": ""
+    },
+    {
+     "pos": 103,
+     "nom": "CABALL SEGUI, NURI",
+     "temps": "01:23:53",
+     "sexe": "F",
+     "posSexe": 33,
+     "cat": "ABS",
+     "posCat": 33,
+     "club": ""
+    },
+    {
+     "pos": 104,
+     "nom": "PLANAS CABALL, MARIA",
+     "temps": "01:23:55",
+     "sexe": "F",
+     "posSexe": 34,
+     "cat": "ABS",
+     "posCat": 34,
+     "club": ""
+    },
+    {
+     "pos": 105,
+     "nom": "GUITART RODRIGUEZ, POL",
+     "temps": "01:24:31",
+     "sexe": "M",
+     "posSexe": 71,
+     "cat": "ABS",
+     "posCat": 71,
+     "club": ""
+    },
+    {
+     "pos": 106,
+     "nom": "GUITART LLEDÓ, FRANCESC",
+     "temps": "01:24:34",
+     "sexe": "M",
+     "posSexe": 72,
+     "cat": "ABS",
+     "posCat": 72,
+     "club": ""
+    },
+    {
+     "pos": 107,
+     "nom": "LLAMAS VIUSA, MAX",
+     "temps": "01:24:41",
+     "sexe": "M",
+     "posSexe": 73,
+     "cat": "ABS",
+     "posCat": 73,
+     "club": ""
+    },
+    {
+     "pos": 108,
+     "nom": "VIUSA BARBARA, ANNA",
+     "temps": "01:24:43",
+     "sexe": "F",
+     "posSexe": 35,
+     "cat": "ABS",
+     "posCat": 35,
+     "club": ""
+    },
+    {
+     "pos": 109,
+     "nom": "PEREZ SANCHEZ, PEDRO",
+     "temps": "01:25:11",
+     "sexe": "M",
+     "posSexe": 74,
+     "cat": "ABS",
+     "posCat": 74,
+     "club": ""
+    },
+    {
+     "pos": 110,
+     "nom": "VITALLA BATLLE, ROSER",
+     "temps": "01:26:38",
+     "sexe": "F",
+     "posSexe": 36,
+     "cat": "ABS",
+     "posCat": 36,
+     "club": ""
+    },
+    {
+     "pos": 111,
+     "nom": "MINDAN CORTADA, ANDREU",
+     "temps": "01:26:41",
+     "sexe": "M",
+     "posSexe": 75,
+     "cat": "ABS",
+     "posCat": 75,
+     "club": ""
+    },
+    {
+     "pos": 112,
+     "nom": "MACH ARELLANO, SÒNIA",
+     "temps": "01:27:34",
+     "sexe": "F",
+     "posSexe": 37,
+     "cat": "ABS",
+     "posCat": 37,
+     "club": ""
+    },
+    {
+     "pos": 113,
+     "nom": "MANZANO, INGRID",
+     "temps": "01:27:36",
+     "sexe": "F",
+     "posSexe": 38,
+     "cat": "ABS",
+     "posCat": 38,
+     "club": ""
+    },
+    {
+     "pos": 114,
+     "nom": "BENABID ALONSO, NOUR",
+     "temps": "01:27:46",
+     "sexe": "M",
+     "posSexe": 76,
+     "cat": "ABS",
+     "posCat": 76,
+     "club": ""
+    },
+    {
+     "pos": 115,
+     "nom": "WALKER, VICTORIA",
+     "temps": "01:27:47",
+     "sexe": "F",
+     "posSexe": 39,
+     "cat": "ABS",
+     "posCat": 39,
+     "club": ""
+    },
+    {
+     "pos": 116,
+     "nom": "FERNANDEZ MARTINEZ, ALBA",
+     "temps": "01:30:02",
+     "sexe": "F",
+     "posSexe": 40,
+     "cat": "ABS",
+     "posCat": 40,
+     "club": ""
+    },
+    {
+     "pos": 117,
+     "nom": "FERRERA CEADA, SARA",
+     "temps": "01:30:02",
+     "sexe": "F",
+     "posSexe": 41,
+     "cat": "ABS",
+     "posCat": 41,
+     "club": ""
+    },
+    {
+     "pos": 118,
+     "nom": "VIÑAS BADAL, REGINA",
+     "temps": "01:31:14",
+     "sexe": "F",
+     "posSexe": 42,
+     "cat": "ABS",
+     "posCat": 42,
+     "club": ""
+    },
+    {
+     "pos": 119,
+     "nom": "GUTIERREZ NARANJO, ANTONIO",
+     "temps": "01:31:36",
+     "sexe": "M",
+     "posSexe": 77,
+     "cat": "ABS",
+     "posCat": 77,
+     "club": ""
+    },
+    {
+     "pos": 120,
+     "nom": "ADMETLLA MASERAS, JOSEP",
+     "temps": "01:32:46",
+     "sexe": "M",
+     "posSexe": 78,
+     "cat": "ABS",
+     "posCat": 78,
+     "club": ""
+    },
+    {
+     "pos": 121,
+     "nom": "COMAMALA NICOLAO, VICTORIA",
+     "temps": "01:32:51",
+     "sexe": "F",
+     "posSexe": 43,
+     "cat": "ABS",
+     "posCat": 43,
+     "club": ""
+    },
+    {
+     "pos": 122,
+     "nom": "SURROCA FERNANDEZ, MARINA",
+     "temps": "01:33:21",
+     "sexe": "F",
+     "posSexe": 44,
+     "cat": "ABS",
+     "posCat": 44,
+     "club": ""
+    },
+    {
+     "pos": 123,
+     "nom": "SEBASTIAN TORRES, JOFRE",
+     "temps": "01:33:21",
+     "sexe": "M",
+     "posSexe": 79,
+     "cat": "ABS",
+     "posCat": 79,
+     "club": ""
+    },
+    {
+     "pos": 124,
+     "nom": "PALLEJÀ TORRENS, NURIA",
+     "temps": "01:33:25",
+     "sexe": "F",
+     "posSexe": 45,
+     "cat": "ABS",
+     "posCat": 46,
+     "club": ""
+    },
+    {
+     "pos": 125,
+     "nom": "CARNICE MONSALVE, VANESSA",
+     "temps": "01:33:25",
+     "sexe": "F",
+     "posSexe": 46,
+     "cat": "ABS",
+     "posCat": 45,
+     "club": ""
+    },
+    {
+     "pos": 126,
+     "nom": "ORTIZ GUTIERREZ, LAURA",
+     "temps": "01:33:28",
+     "sexe": "F",
+     "posSexe": 47,
+     "cat": "ABS",
+     "posCat": 47,
+     "club": ""
+    },
+    {
+     "pos": 127,
+     "nom": "MASPONS CARRIZO, MIREIA",
+     "temps": "01:33:28",
+     "sexe": "F",
+     "posSexe": 48,
+     "cat": "ABS",
+     "posCat": 48,
+     "club": ""
+    },
+    {
+     "pos": 128,
+     "nom": "PUJOL RENART, CARME",
+     "temps": "01:33:39",
+     "sexe": "F",
+     "posSexe": 49,
+     "cat": "ABS",
+     "posCat": 49,
+     "club": ""
+    },
+    {
+     "pos": 129,
+     "nom": "HERNÁNDEZ COLOMÉ, JACOB",
+     "temps": "01:33:41",
+     "sexe": "M",
+     "posSexe": 80,
+     "cat": "ABS",
+     "posCat": 80,
+     "club": ""
+    },
+    {
+     "pos": 130,
+     "nom": "ROVIRA, ANNA MA",
+     "temps": "01:34:03",
+     "sexe": "F",
+     "posSexe": 50,
+     "cat": "ABS",
+     "posCat": 50,
+     "club": ""
+    },
+    {
+     "pos": 131,
+     "nom": "FERNÁNDEZ COCA, PATRÍCIA",
+     "temps": "01:34:06",
+     "sexe": "F",
+     "posSexe": 51,
+     "cat": "ABS",
+     "posCat": 51,
+     "club": ""
+    },
+    {
+     "pos": 132,
+     "nom": "ANDREU FERRERA, MANUEL",
+     "temps": "01:34:09",
+     "sexe": "M",
+     "posSexe": 81,
+     "cat": "ABS",
+     "posCat": 81,
+     "club": ""
+    },
+    {
+     "pos": 133,
+     "nom": "GUANACHI, ALEX",
+     "temps": "01:34:11",
+     "sexe": "M",
+     "posSexe": 82,
+     "cat": "ABS",
+     "posCat": 82,
+     "club": ""
+    },
+    {
+     "pos": 134,
+     "nom": "LLONÇ, SERGI",
+     "temps": "01:34:14",
+     "sexe": "M",
+     "posSexe": 83,
+     "cat": "ABS",
+     "posCat": 84,
+     "club": ""
+    },
+    {
+     "pos": 135,
+     "nom": "LLONÇ, CARLOS",
+     "temps": "01:34:14",
+     "sexe": "M",
+     "posSexe": 84,
+     "cat": "ABS",
+     "posCat": 83,
+     "club": ""
+    },
+    {
+     "pos": 136,
+     "nom": "HERNÁNDEZ PLANAS, ANNA",
+     "temps": "01:36:43",
+     "sexe": "F",
+     "posSexe": 52,
+     "cat": "ABS",
+     "posCat": 52,
+     "club": ""
+    },
+    {
+     "pos": 137,
+     "nom": "GAY MERCADER, ANNA",
+     "temps": "01:37:48",
+     "sexe": "F",
+     "posSexe": 53,
+     "cat": "ABS",
+     "posCat": 53,
+     "club": ""
+    },
+    {
+     "pos": 138,
+     "nom": "TEIXIDOR FROU, EVA",
+     "temps": "01:37:48",
+     "sexe": "F",
+     "posSexe": 54,
+     "cat": "ABS",
+     "posCat": 54,
+     "club": ""
+    },
+    {
+     "pos": 139,
+     "nom": "RISQUE HERNÁNDEZ , TERESA",
+     "temps": "01:38:01",
+     "sexe": "F",
+     "posSexe": 55,
+     "cat": "ABS",
+     "posCat": 55,
+     "club": ""
+    },
+    {
+     "pos": 140,
+     "nom": "ANDREU GARCIA, MONTSERRAT",
+     "temps": "01:38:03",
+     "sexe": "F",
+     "posSexe": 56,
+     "cat": "ABS",
+     "posCat": 56,
+     "club": ""
+    },
+    {
+     "pos": 141,
+     "nom": "COLOMER, DOLORS",
+     "temps": "01:38:04",
+     "sexe": "F",
+     "posSexe": 57,
+     "cat": "ABS",
+     "posCat": 57,
+     "club": ""
+    },
+    {
+     "pos": 142,
+     "nom": "ALVAREZ AMADOR, CARMEN",
+     "temps": "01:38:05",
+     "sexe": "F",
+     "posSexe": 58,
+     "cat": "ABS",
+     "posCat": 58,
+     "club": ""
+    },
+    {
+     "pos": 143,
+     "nom": "MACAU MARTINEZ, ELOI",
+     "temps": "01:39:00",
+     "sexe": "M",
+     "posSexe": 85,
+     "cat": "ABS",
+     "posCat": 85,
+     "club": ""
+    },
+    {
+     "pos": 144,
+     "nom": "CEPERO, CHARLIY",
+     "temps": "01:39:02",
+     "sexe": "M",
+     "posSexe": 86,
+     "cat": "ABS",
+     "posCat": 86,
+     "club": ""
+    },
+    {
+     "pos": 145,
+     "nom": "MANZANO, GERMAN",
+     "temps": "01:39:08",
+     "sexe": "M",
+     "posSexe": 87,
+     "cat": "ABS",
+     "posCat": 87,
+     "club": ""
+    },
+    {
+     "pos": 146,
+     "nom": "MAYORAL SANÉS, CRISTINA",
+     "temps": "01:39:33",
+     "sexe": "F",
+     "posSexe": 59,
+     "cat": "ABS",
+     "posCat": 59,
+     "club": ""
+    },
+    {
+     "pos": 147,
+     "nom": "PADROSA, JAONA",
+     "temps": "01:39:43",
+     "sexe": "M",
+     "posSexe": 88,
+     "cat": "ABS",
+     "posCat": 88,
+     "club": ""
+    },
+    {
+     "pos": 148,
+     "nom": "PALAHI SITJA, ESTER",
+     "temps": "01:40:04",
+     "sexe": "F",
+     "posSexe": 60,
+     "cat": "ABS",
+     "posCat": 60,
+     "club": ""
+    },
+    {
+     "pos": 149,
+     "nom": "CORTADA DIUDE , SARA",
+     "temps": "01:40:08",
+     "sexe": "F",
+     "posSexe": 61,
+     "cat": "ABS",
+     "posCat": 61,
+     "club": ""
+    },
+    {
+     "pos": 150,
+     "nom": "MANENT RIBAS, GEMMA",
+     "temps": "01:41:17",
+     "sexe": "F",
+     "posSexe": 62,
+     "cat": "ABS",
+     "posCat": 62,
+     "club": ""
+    },
+    {
+     "pos": 151,
+     "nom": "FLORES TAPIA, TONI",
+     "temps": "01:41:23",
+     "sexe": "M",
+     "posSexe": 89,
+     "cat": "ABS",
+     "posCat": 89,
+     "club": ""
+    },
+    {
+     "pos": 152,
+     "nom": "MARTIN SIERRA, CLAUDIA",
+     "temps": "01:41:27",
+     "sexe": "F",
+     "posSexe": 63,
+     "cat": "ABS",
+     "posCat": 63,
+     "club": ""
+    },
+    {
+     "pos": 153,
+     "nom": "MARTIN DEULOFEU, DAVID",
+     "temps": "01:41:29",
+     "sexe": "M",
+     "posSexe": 90,
+     "cat": "ABS",
+     "posCat": 90,
+     "club": ""
+    },
+    {
+     "pos": 154,
+     "nom": "GARRE PELEGRINA, SARA",
+     "temps": "01:42:19",
+     "sexe": "F",
+     "posSexe": 64,
+     "cat": "ABS",
+     "posCat": 64,
+     "club": ""
+    },
+    {
+     "pos": 155,
+     "nom": "PELEGRINA GOMEZ, SUSANA",
+     "temps": "01:42:28",
+     "sexe": "F",
+     "posSexe": 65,
+     "cat": "ABS",
+     "posCat": 65,
+     "club": ""
+    },
+    {
+     "pos": 156,
+     "nom": "PADILLA JIMENEZ, ESTHER",
+     "temps": "01:42:37",
+     "sexe": "F",
+     "posSexe": 66,
+     "cat": "ABS",
+     "posCat": 66,
+     "club": ""
+    },
+    {
+     "pos": 157,
+     "nom": "CARRASCO ALCARIO, RAQUEL",
+     "temps": "01:42:42",
+     "sexe": "F",
+     "posSexe": 67,
+     "cat": "ABS",
+     "posCat": 67,
+     "club": ""
+    },
+    {
+     "pos": 158,
+     "nom": "SÁNCHEZ AGER, JOSE MARI",
+     "temps": "01:42:43",
+     "sexe": "M",
+     "posSexe": 91,
+     "cat": "ABS",
+     "posCat": 91,
+     "club": ""
+    },
+    {
+     "pos": 159,
+     "nom": "SERRATS DUNÉS, MAITE",
+     "temps": "01:42:44",
+     "sexe": "F",
+     "posSexe": 68,
+     "cat": "ABS",
+     "posCat": 68,
+     "club": ""
+    },
+    {
+     "pos": 160,
+     "nom": "DIAZ FERNANDEZ, VANESSA",
+     "temps": "01:42:45",
+     "sexe": "F",
+     "posSexe": 69,
+     "cat": "ABS",
+     "posCat": 69,
+     "club": ""
+    },
+    {
+     "pos": 161,
+     "nom": "CASTILLO GONZALEZ, ARANTXA",
+     "temps": "01:42:49",
+     "sexe": "F",
+     "posSexe": 70,
+     "cat": "ABS",
+     "posCat": 70,
+     "club": ""
+    },
+    {
+     "pos": 162,
+     "nom": "DOMENECH, CARLES",
+     "temps": "01:43:48",
+     "sexe": "M",
+     "posSexe": 92,
+     "cat": "ABS",
+     "posCat": 92,
+     "club": ""
+    },
+    {
+     "pos": 163,
+     "nom": "HERNANDEZ, LUIS",
+     "temps": "01:44:12",
+     "sexe": "M",
+     "posSexe": 93,
+     "cat": "ABS",
+     "posCat": 93,
+     "club": ""
+    },
+    {
+     "pos": 164,
+     "nom": "GONZALEZ, ANA",
+     "temps": "01:44:13",
+     "sexe": "F",
+     "posSexe": 71,
+     "cat": "ABS",
+     "posCat": 71,
+     "club": ""
+    },
+    {
+     "pos": 165,
+     "nom": "COLOMER, GUILLEM",
+     "temps": "01:44:15",
+     "sexe": "M",
+     "posSexe": 94,
+     "cat": "ABS",
+     "posCat": 94,
+     "club": ""
+    },
+    {
+     "pos": 166,
+     "nom": "CHAVES ALVAREZ, MARISOL",
+     "temps": "01:44:18",
+     "sexe": "F",
+     "posSexe": 72,
+     "cat": "ABS",
+     "posCat": 72,
+     "club": ""
+    },
+    {
+     "pos": 167,
+     "nom": "AYUSO, CLAUDIA",
+     "temps": "01:44:29",
+     "sexe": "F",
+     "posSexe": 73,
+     "cat": "ABS",
+     "posCat": 73,
+     "club": ""
+    },
+    {
+     "pos": 168,
+     "nom": "FARRÉS CERVERA, ALBA",
+     "temps": "01:45:37",
+     "sexe": "F",
+     "posSexe": 74,
+     "cat": "ABS",
+     "posCat": 74,
+     "club": ""
+    },
+    {
+     "pos": 169,
+     "nom": "FARRÉS GALLEGO, JORDI",
+     "temps": "01:45:38",
+     "sexe": "M",
+     "posSexe": 95,
+     "cat": "ABS",
+     "posCat": 95,
+     "club": ""
+    },
+    {
+     "pos": 170,
+     "nom": "CERVERA GONZALEZ, MIREIA",
+     "temps": "01:45:41",
+     "sexe": "F",
+     "posSexe": 75,
+     "cat": "ABS",
+     "posCat": 75,
+     "club": ""
+    },
+    {
+     "pos": 171,
+     "nom": "SORIA MUÑOZ, JUAN",
+     "temps": "01:45:45",
+     "sexe": "M",
+     "posSexe": 96,
+     "cat": "ABS",
+     "posCat": 96,
+     "club": ""
+    },
+    {
+     "pos": 172,
+     "nom": "TORRES LOPERA, ROSARIO",
+     "temps": "01:46:10",
+     "sexe": "F",
+     "posSexe": 76,
+     "cat": "ABS",
+     "posCat": 76,
+     "club": ""
+    },
+    {
+     "pos": 173,
+     "nom": "TORRES LOPERA , PAQUI",
+     "temps": "01:46:11",
+     "sexe": "F",
+     "posSexe": 77,
+     "cat": "ABS",
+     "posCat": 77,
+     "club": ""
+    },
+    {
+     "pos": 174,
+     "nom": "GUTIERREZ NARANJO, PEPA",
+     "temps": "01:46:22",
+     "sexe": "F",
+     "posSexe": 78,
+     "cat": "ABS",
+     "posCat": 78,
+     "club": ""
+    },
+    {
+     "pos": 175,
+     "nom": "ORTIZ GUTIERREZ, RAFA",
+     "temps": "01:46:23",
+     "sexe": "M",
+     "posSexe": 97,
+     "cat": "ABS",
+     "posCat": 97,
+     "club": ""
+    },
+    {
+     "pos": 176,
+     "nom": "SANJUAN DOMENE, JOSEP",
+     "temps": "01:48:15",
+     "sexe": "M",
+     "posSexe": 98,
+     "cat": "ABS",
+     "posCat": 98,
+     "club": ""
+    },
+    {
+     "pos": 177,
+     "nom": "LÓPEZ GARCIA, ELENA",
+     "temps": "01:48:16",
+     "sexe": "F",
+     "posSexe": 79,
+     "cat": "ABS",
+     "posCat": 79,
+     "club": ""
+    },
+    {
+     "pos": 178,
+     "nom": "SUANA, EVA",
+     "temps": "01:48:40",
+     "sexe": "F",
+     "posSexe": 80,
+     "cat": "ABS",
+     "posCat": 80,
+     "club": ""
+    },
+    {
+     "pos": 179,
+     "nom": "SOT, ANDREU",
+     "temps": "01:48:48",
+     "sexe": "M",
+     "posSexe": 99,
+     "cat": "ABS",
+     "posCat": 99,
+     "club": ""
+    },
+    {
+     "pos": 180,
+     "nom": "VILÀ, JOSEP",
+     "temps": "01:48:51",
+     "sexe": "M",
+     "posSexe": 100,
+     "cat": "ABS",
+     "posCat": 100,
+     "club": ""
+    },
+    {
+     "pos": 181,
+     "nom": "PIZARRO PEREZ, POL",
+     "temps": "01:50:00",
+     "sexe": "M",
+     "posSexe": 101,
+     "cat": "ABS",
+     "posCat": 101,
+     "club": ""
+    },
+    {
+     "pos": 182,
+     "nom": "OCHOA TURRO, GAEL",
+     "temps": "01:50:02",
+     "sexe": "M",
+     "posSexe": 102,
+     "cat": "ABS",
+     "posCat": 102,
+     "club": ""
+    },
+    {
+     "pos": 183,
+     "nom": "COLOM HDEZ, ARIADNA",
+     "temps": "01:50:07",
+     "sexe": "F",
+     "posSexe": 81,
+     "cat": "ABS",
+     "posCat": 81,
+     "club": ""
+    },
+    {
+     "pos": 184,
+     "nom": "JUANOLA ASTAFIEVA, IRINA",
+     "temps": "01:50:30",
+     "sexe": "F",
+     "posSexe": 82,
+     "cat": "ABS",
+     "posCat": 82,
+     "club": ""
+    },
+    {
+     "pos": 185,
+     "nom": "JUANOLA GONZALEZ, PERE",
+     "temps": "01:50:35",
+     "sexe": "M",
+     "posSexe": 103,
+     "cat": "ABS",
+     "posCat": 103,
+     "club": ""
+    },
+    {
+     "pos": 186,
+     "nom": "CODERCH NICOLAU, ELISABETH",
+     "temps": "01:50:41",
+     "sexe": "F",
+     "posSexe": 83,
+     "cat": "ABS",
+     "posCat": 83,
+     "club": ""
+    },
+    {
+     "pos": 187,
+     "nom": "QUERA PLA, ESTEVE",
+     "temps": "01:50:45",
+     "sexe": "M",
+     "posSexe": 104,
+     "cat": "ABS",
+     "posCat": 104,
+     "club": ""
+    },
+    {
+     "pos": 188,
+     "nom": "RACIMO FIGUERAS, SILVIA",
+     "temps": "01:51:01",
+     "sexe": "F",
+     "posSexe": 84,
+     "cat": "ABS",
+     "posCat": 84,
+     "club": ""
+    },
+    {
+     "pos": 189,
+     "nom": "PORTERIAS, OLGA",
+     "temps": "01:52:29",
+     "sexe": "F",
+     "posSexe": 85,
+     "cat": "ABS",
+     "posCat": 85,
+     "club": ""
+    },
+    {
+     "pos": 190,
+     "nom": ", DORSAL 435",
+     "temps": "01:52:45",
+     "sexe": "M",
+     "posSexe": 105,
+     "cat": "ABS",
+     "posCat": 105,
+     "club": ""
+    },
+    {
+     "pos": 191,
+     "nom": "PIZARRO DOMINGUEZ, JAVIER",
+     "temps": "01:52:46",
+     "sexe": "M",
+     "posSexe": 106,
+     "cat": "ABS",
+     "posCat": 106,
+     "club": ""
+    },
+    {
+     "pos": 192,
+     "nom": "PIZARRO PEREZ, EMMA",
+     "temps": "01:52:48",
+     "sexe": "F",
+     "posSexe": 86,
+     "cat": "ABS",
+     "posCat": 86,
+     "club": ""
+    },
+    {
+     "pos": 193,
+     "nom": "SUNYER CORTADA, BERTA",
+     "temps": "01:57:05",
+     "sexe": "F",
+     "posSexe": 87,
+     "cat": "ABS",
+     "posCat": 87,
+     "club": ""
+    },
+    {
+     "pos": 194,
+     "nom": "GONZALEZ ALEN, ANNA",
+     "temps": "01:57:08",
+     "sexe": "F",
+     "posSexe": 88,
+     "cat": "ABS",
+     "posCat": 88,
+     "club": ""
+    },
+    {
+     "pos": 195,
+     "nom": "ASTAFIEVA, EKATERINA",
+     "temps": "01:57:14",
+     "sexe": "F",
+     "posSexe": 89,
+     "cat": "ABS",
+     "posCat": 89,
+     "club": ""
+    },
+    {
+     "pos": 196,
+     "nom": "QUESADA BARCELÓ, JANA",
+     "temps": "01:57:16",
+     "sexe": "F",
+     "posSexe": 90,
+     "cat": "ABS",
+     "posCat": 90,
+     "club": ""
+    },
+    {
+     "pos": 197,
+     "nom": "DOMENECH BAYONA, YANNICK",
+     "temps": "01:58:22",
+     "sexe": "M",
+     "posSexe": 107,
+     "cat": "ABS",
+     "posCat": 107,
+     "club": ""
+    },
+    {
+     "pos": 198,
+     "nom": "DOMENECH BAYONA, ARLET",
+     "temps": "01:58:22",
+     "sexe": "F",
+     "posSexe": 91,
+     "cat": "ABS",
+     "posCat": 91,
+     "club": ""
+    },
+    {
+     "pos": 199,
+     "nom": "BAYONA LUCENA, CLARA",
+     "temps": "01:58:23",
+     "sexe": "F",
+     "posSexe": 92,
+     "cat": "ABS",
+     "posCat": 92,
+     "club": ""
+    },
+    {
+     "pos": 200,
+     "nom": "RODRÍGUEZ ORTEGA, EROS",
+     "temps": "02:03:33",
+     "sexe": "M",
+     "posSexe": 108,
+     "cat": "ABS",
+     "posCat": 108,
+     "club": ""
+    },
+    {
+     "pos": 201,
+     "nom": "RODRÍGUEZ ORTEGA, NURIA",
+     "temps": "02:03:36",
+     "sexe": "F",
+     "posSexe": 93,
+     "cat": "ABS",
+     "posCat": 93,
+     "club": ""
+    },
+    {
+     "pos": 202,
+     "nom": "STEPIEÑ STAWICKA, MACIEJ",
+     "temps": "02:03:46",
+     "sexe": "M",
+     "posSexe": 109,
+     "cat": "ABS",
+     "posCat": 109,
+     "club": ""
+    },
+    {
+     "pos": 203,
+     "nom": "CAUSSA CASTELLÀ, JAN",
+     "temps": "02:04:02",
+     "sexe": "M",
+     "posSexe": 110,
+     "cat": "ABS",
+     "posCat": 110,
+     "club": ""
+    },
+    {
+     "pos": 204,
+     "nom": "OCHOA TURRO, MARCEL",
+     "temps": "02:04:04",
+     "sexe": "M",
+     "posSexe": 111,
+     "cat": "ABS",
+     "posCat": 111,
+     "club": ""
+    },
+    {
+     "pos": 205,
+     "nom": "FACUSEH RACIMO, MARC",
+     "temps": "02:04:06",
+     "sexe": "M",
+     "posSexe": 112,
+     "cat": "ABS",
+     "posCat": 112,
+     "club": ""
+    },
+    {
+     "pos": 206,
+     "nom": "SERRANO GARCIA, DANIEL",
+     "temps": "02:04:42",
+     "sexe": "M",
+     "posSexe": 113,
+     "cat": "ABS",
+     "posCat": 113,
+     "club": ""
+    },
+    {
+     "pos": 207,
+     "nom": "SERRANO GARCIA, JOEL",
+     "temps": "02:04:43",
+     "sexe": "M",
+     "posSexe": 114,
+     "cat": "ABS",
+     "posCat": 114,
+     "club": ""
+    },
+    {
+     "pos": 208,
+     "nom": "TURRO APPELBOOM , CAROL",
+     "temps": "02:05:23",
+     "sexe": "F",
+     "posSexe": 94,
+     "cat": "ABS",
+     "posCat": 94,
+     "club": ""
+    },
+    {
+     "pos": 209,
+     "nom": "RACIMO FIGUERAS, SUSANNA",
+     "temps": "02:05:31",
+     "sexe": "F",
+     "posSexe": 95,
+     "cat": "ABS",
+     "posCat": 95,
+     "club": ""
+    },
+    {
+     "pos": 210,
+     "nom": "OSORIO FERNANDEZ, MARGARITA",
+     "temps": "02:08:26",
+     "sexe": "F",
+     "posSexe": 96,
+     "cat": "ABS",
+     "posCat": 96,
+     "club": ""
+    },
+    {
+     "pos": 211,
+     "nom": "VERGELIO, JOSEP MA",
+     "temps": "02:13:43",
+     "sexe": "M",
+     "posSexe": 115,
+     "cat": "ABS",
+     "posCat": 115,
+     "club": ""
+    },
+    {
+     "pos": 212,
+     "nom": "BARIONUEVO, GERONIMO",
+     "temps": "02:13:53",
+     "sexe": "M",
+     "posSexe": 116,
+     "cat": "ABS",
+     "posCat": 116,
+     "club": ""
+    },
+    {
+     "pos": 213,
+     "nom": "ANTONIO MORALES, YSABEL",
+     "temps": "02:14:44",
+     "sexe": "F",
+     "posSexe": 97,
+     "cat": "ABS",
+     "posCat": 97,
+     "club": ""
+    },
+    {
+     "pos": 214,
+     "nom": "FERNANDEZ, CARLOS",
+     "temps": "02:14:53",
+     "sexe": "M",
+     "posSexe": 117,
+     "cat": "ABS",
+     "posCat": 117,
+     "club": ""
+    },
+    {
+     "pos": 215,
+     "nom": "HERRERA, MANUEL",
+     "temps": "02:15:07",
+     "sexe": "M",
+     "posSexe": 118,
+     "cat": "ABS",
+     "posCat": 118,
+     "club": ""
+    },
+    {
+     "pos": 216,
+     "nom": "MENDEZ, MARIBEL",
+     "temps": "02:15:08",
+     "sexe": "F",
+     "posSexe": 98,
+     "cat": "ABS",
+     "posCat": 98,
+     "club": ""
+    },
+    {
+     "pos": 217,
+     "nom": "FURCAT GUANTER, MARTA",
+     "temps": "02:16:22",
+     "sexe": "F",
+     "posSexe": 99,
+     "cat": "ABS",
+     "posCat": 99,
+     "club": ""
+    },
+    {
+     "pos": 218,
+     "nom": "SERRANO ANTONIO, JORDI",
+     "temps": "02:17:26",
+     "sexe": "M",
+     "posSexe": 119,
+     "cat": "ABS",
+     "posCat": 119,
+     "club": ""
+    },
+    {
+     "pos": 219,
+     "nom": "GARCIA TEJADA, MÓNICA",
+     "temps": "02:17:27",
+     "sexe": "F",
+     "posSexe": 100,
+     "cat": "ABS",
+     "posCat": 100,
+     "club": ""
+    },
+    {
+     "pos": 220,
+     "nom": "CASTELLÀ FURCAT, CLARA",
+     "temps": "02:20:42",
+     "sexe": "F",
+     "posSexe": 101,
+     "cat": "ABS",
+     "posCat": 101,
+     "club": ""
+    },
+    {
+     "pos": 221,
+     "nom": "ROIG TURRO, DOLORS",
+     "temps": "02:23:45",
+     "sexe": "F",
+     "posSexe": 102,
+     "cat": "ABS",
+     "posCat": 102,
+     "club": ""
+    },
+    {
+     "pos": 222,
+     "nom": "PEREZ SASTRE, CARLA",
+     "temps": "02:24:42",
+     "sexe": "F",
+     "posSexe": 103,
+     "cat": "ABS",
+     "posCat": 103,
+     "club": ""
+    },
+    {
+     "pos": 223,
+     "nom": "PEREZ JORDAN, JORDI",
+     "temps": "02:25:14",
+     "sexe": "M",
+     "posSexe": 120,
+     "cat": "ABS",
+     "posCat": 120,
+     "club": ""
+    },
+    {
+     "pos": 224,
+     "nom": "SILVA, CARMEN",
+     "temps": "02:36:25",
+     "sexe": "F",
+     "posSexe": 104,
+     "cat": "ABS",
+     "posCat": 104,
+     "club": ""
+    },
+    {
+     "pos": 225,
+     "nom": "BARTHOLOMEW, ALIX",
+     "temps": "02:36:26",
+     "sexe": "F",
+     "posSexe": 105,
+     "cat": "ABS",
+     "posCat": 105,
+     "club": ""
+    },
+    {
+     "pos": 226,
+     "nom": "RICART VERDAGUER, PILAR",
+     "temps": "02:36:30",
+     "sexe": "F",
+     "posSexe": 106,
+     "cat": "ABS",
+     "posCat": 106,
+     "club": ""
+    },
+    {
+     "pos": 227,
+     "nom": "KUNECOVA, JANA",
+     "temps": "02:43:26",
+     "sexe": "F",
+     "posSexe": 107,
+     "cat": "ABS",
+     "posCat": 107,
+     "club": ""
+    },
+    {
+     "pos": 228,
+     "nom": "DOMINGUEZ, DANIEL",
+     "temps": "02:43:32",
+     "sexe": "M",
+     "posSexe": 121,
+     "cat": "ABS",
+     "posCat": 121,
+     "club": ""
+    },
+    {
+     "pos": 229,
+     "nom": "GELADA TURRO, CARME",
+     "temps": "02:45:32",
+     "sexe": "F",
+     "posSexe": 108,
+     "cat": "ABS",
+     "posCat": 108,
+     "club": ""
+    },
+    {
+     "pos": 230,
+     "nom": "VIÑALES, OLGA",
+     "temps": "02:45:34",
+     "sexe": "F",
+     "posSexe": 109,
+     "cat": "ABS",
+     "posCat": 109,
+     "club": ""
+    }
+   ]
+  },
+  {
+   "slug": "trail",
+   "nom": "TRAIL",
+   "files": [
+    {
+     "pos": 1,
+     "nom": "HERNANDEZ MOYA, RUBEN",
+     "temps": "01:48:03",
+     "sexe": "M",
+     "posSexe": 1,
+     "cat": "ABS",
+     "posCat": 1,
+     "club": ""
+    },
+    {
+     "pos": 2,
+     "nom": "CRUZ, MIQUEL",
+     "temps": "01:52:51",
+     "sexe": "M",
+     "posSexe": 2,
+     "cat": "ABS",
+     "posCat": 2,
+     "club": ""
+    },
+    {
+     "pos": 3,
+     "nom": "PUIG SANCHEZ, MARTÍ",
+     "temps": "01:55:27",
+     "sexe": "M",
+     "posSexe": 3,
+     "cat": "ABS",
+     "posCat": 3,
+     "club": ""
+    },
+    {
+     "pos": 4,
+     "nom": "MATEOS, DESI",
+     "temps": "01:57:58",
+     "sexe": "M",
+     "posSexe": 4,
+     "cat": "ABS",
+     "posCat": 4,
+     "club": ""
+    },
+    {
+     "pos": 5,
+     "nom": "GALLIFA CASADESUS, JORDI",
+     "temps": "01:58:57",
+     "sexe": "M",
+     "posSexe": 5,
+     "cat": "ABS",
+     "posCat": 5,
+     "club": ""
+    },
+    {
+     "pos": 6,
+     "nom": "LLAMAS BOZA, XAVI",
+     "temps": "01:59:26",
+     "sexe": "M",
+     "posSexe": 6,
+     "cat": "ABS",
+     "posCat": 6,
+     "club": ""
+    },
+    {
+     "pos": 7,
+     "nom": "TORRENT JOVEN, FRANCESC",
+     "temps": "02:02:59",
+     "sexe": "M",
+     "posSexe": 7,
+     "cat": "ABS",
+     "posCat": 7,
+     "club": ""
+    },
+    {
+     "pos": 8,
+     "nom": "GUIX BOIX, XEVI",
+     "temps": "02:03:47",
+     "sexe": "M",
+     "posSexe": 8,
+     "cat": "ABS",
+     "posCat": 8,
+     "club": ""
+    },
+    {
+     "pos": 9,
+     "nom": "ALZINA FAJARDO, DAVID",
+     "temps": "02:03:56",
+     "sexe": "M",
+     "posSexe": 9,
+     "cat": "ABS",
+     "posCat": 9,
+     "club": ""
+    },
+    {
+     "pos": 10,
+     "nom": "ANTONIO BONET, MIQUEL",
+     "temps": "02:04:16",
+     "sexe": "M",
+     "posSexe": 10,
+     "cat": "ABS",
+     "posCat": 10,
+     "club": ""
+    },
+    {
+     "pos": 11,
+     "nom": "GARRIDO , OSCAR",
+     "temps": "02:05:14",
+     "sexe": "M",
+     "posSexe": 11,
+     "cat": "ABS",
+     "posCat": 11,
+     "club": ""
+    },
+    {
+     "pos": 12,
+     "nom": "CASANOVAS PALLISERA, RAIMON",
+     "temps": "02:06:09",
+     "sexe": "M",
+     "posSexe": 12,
+     "cat": "ABS",
+     "posCat": 12,
+     "club": ""
+    },
+    {
+     "pos": 13,
+     "nom": "PEREZ MARTINEZ, HECTOR",
+     "temps": "02:08:24",
+     "sexe": "M",
+     "posSexe": 13,
+     "cat": "ABS",
+     "posCat": 13,
+     "club": ""
+    },
+    {
+     "pos": 14,
+     "nom": "PICART CAIXAS, CLIMENT",
+     "temps": "02:10:15",
+     "sexe": "M",
+     "posSexe": 14,
+     "cat": "ABS",
+     "posCat": 14,
+     "club": ""
+    },
+    {
+     "pos": 15,
+     "nom": "SAENZ AVILA, CARLES",
+     "temps": "02:10:49",
+     "sexe": "M",
+     "posSexe": 15,
+     "cat": "ABS",
+     "posCat": 15,
+     "club": ""
+    },
+    {
+     "pos": 16,
+     "nom": "MARCHIONI, THIERRY",
+     "temps": "02:14:12",
+     "sexe": "M",
+     "posSexe": 16,
+     "cat": "ABS",
+     "posCat": 16,
+     "club": ""
+    },
+    {
+     "pos": 17,
+     "nom": "GONZALEZ PIEDRA, JORDI",
+     "temps": "02:15:48",
+     "sexe": "M",
+     "posSexe": 17,
+     "cat": "ABS",
+     "posCat": 17,
+     "club": ""
+    },
+    {
+     "pos": 18,
+     "nom": "GUSÓ JANÉ, VICENÇ",
+     "temps": "02:15:51",
+     "sexe": "M",
+     "posSexe": 18,
+     "cat": "ABS",
+     "posCat": 18,
+     "club": ""
+    },
+    {
+     "pos": 19,
+     "nom": "RODRIGUEZ CARRES, IVAN",
+     "temps": "02:16:28",
+     "sexe": "M",
+     "posSexe": 19,
+     "cat": "ABS",
+     "posCat": 19,
+     "club": ""
+    },
+    {
+     "pos": 20,
+     "nom": "BORRELL HORTA, JOAN",
+     "temps": "02:18:39",
+     "sexe": "M",
+     "posSexe": 20,
+     "cat": "ABS",
+     "posCat": 20,
+     "club": ""
+    },
+    {
+     "pos": 21,
+     "nom": "DIEZ, GABRIEL",
+     "temps": "02:19:05",
+     "sexe": "M",
+     "posSexe": 21,
+     "cat": "ABS",
+     "posCat": 21,
+     "club": ""
+    },
+    {
+     "pos": 22,
+     "nom": "MARTIN ALONSO, IVAN",
+     "temps": "02:20:10",
+     "sexe": "M",
+     "posSexe": 22,
+     "cat": "ABS",
+     "posCat": 22,
+     "club": ""
+    },
+    {
+     "pos": 23,
+     "nom": "TABOAS ALBIOL, CARLES",
+     "temps": "02:20:13",
+     "sexe": "M",
+     "posSexe": 23,
+     "cat": "ABS",
+     "posCat": 23,
+     "club": ""
+    },
+    {
+     "pos": 24,
+     "nom": "GALVEZ FRIAS , SERGIO",
+     "temps": "02:20:31",
+     "sexe": "M",
+     "posSexe": 24,
+     "cat": "ABS",
+     "posCat": 24,
+     "club": ""
+    },
+    {
+     "pos": 25,
+     "nom": "HERNANDEZ MARTIN, ISAAC",
+     "temps": "02:22:38",
+     "sexe": "M",
+     "posSexe": 25,
+     "cat": "ABS",
+     "posCat": 25,
+     "club": ""
+    },
+    {
+     "pos": 26,
+     "nom": "MORENO DE TENA, JUAN",
+     "temps": "02:22:39",
+     "sexe": "M",
+     "posSexe": 26,
+     "cat": "ABS",
+     "posCat": 26,
+     "club": ""
+    },
+    {
+     "pos": 27,
+     "nom": "HERNANDEZ, ALAN",
+     "temps": "02:23:47",
+     "sexe": "M",
+     "posSexe": 27,
+     "cat": "ABS",
+     "posCat": 27,
+     "club": ""
+    },
+    {
+     "pos": 28,
+     "nom": "HERNÁNDEZ , OSCAR",
+     "temps": "02:23:59",
+     "sexe": "M",
+     "posSexe": 28,
+     "cat": "ABS",
+     "posCat": 28,
+     "club": ""
+    },
+    {
+     "pos": 29,
+     "nom": "VERDOODT CARAZO, PHILIPPE",
+     "temps": "02:24:35",
+     "sexe": "M",
+     "posSexe": 29,
+     "cat": "ABS",
+     "posCat": 29,
+     "club": ""
+    },
+    {
+     "pos": 30,
+     "nom": "CARAVACA FUENTES, PAU",
+     "temps": "02:24:45",
+     "sexe": "M",
+     "posSexe": 30,
+     "cat": "ABS",
+     "posCat": 30,
+     "club": ""
+    },
+    {
+     "pos": 31,
+     "nom": "MARTÍNEZ PENA, BENI",
+     "temps": "02:25:25",
+     "sexe": "M",
+     "posSexe": 31,
+     "cat": "ABS",
+     "posCat": 31,
+     "club": ""
+    },
+    {
+     "pos": 32,
+     "nom": "BONAVIA GUMMÀ, PERE",
+     "temps": "02:26:08",
+     "sexe": "M",
+     "posSexe": 32,
+     "cat": "ABS",
+     "posCat": 32,
+     "club": ""
+    },
+    {
+     "pos": 33,
+     "nom": "SANTOLARIA CLAVAGUERA, JAUME",
+     "temps": "02:27:16",
+     "sexe": "M",
+     "posSexe": 33,
+     "cat": "ABS",
+     "posCat": 33,
+     "club": ""
+    },
+    {
+     "pos": 34,
+     "nom": "ATIENZA RIGAU, MARIANO",
+     "temps": "02:28:48",
+     "sexe": "M",
+     "posSexe": 34,
+     "cat": "ABS",
+     "posCat": 34,
+     "club": ""
+    },
+    {
+     "pos": 35,
+     "nom": "GÜELL RECAS, ANNA",
+     "temps": "02:29:07",
+     "sexe": "F",
+     "posSexe": 1,
+     "cat": "ABS",
+     "posCat": 1,
+     "club": ""
+    },
+    {
+     "pos": 36,
+     "nom": "TABERNER BERNADO, GERARD",
+     "temps": "02:30:03",
+     "sexe": "M",
+     "posSexe": 35,
+     "cat": "ABS",
+     "posCat": 35,
+     "club": ""
+    },
+    {
+     "pos": 37,
+     "nom": "TORRENT JOVEN, ABRIL",
+     "temps": "02:31:16",
+     "sexe": "F",
+     "posSexe": 2,
+     "cat": "ABS",
+     "posCat": 2,
+     "club": ""
+    },
+    {
+     "pos": 38,
+     "nom": "PUIG FORNÉ, XEVI",
+     "temps": "02:31:54",
+     "sexe": "M",
+     "posSexe": 36,
+     "cat": "ABS",
+     "posCat": 36,
+     "club": ""
+    },
+    {
+     "pos": 39,
+     "nom": "LOZANO GONZALEZ, LAURA",
+     "temps": "02:32:20",
+     "sexe": "F",
+     "posSexe": 3,
+     "cat": "ABS",
+     "posCat": 3,
+     "club": ""
+    },
+    {
+     "pos": 40,
+     "nom": "MEDINA MORENO, SARA",
+     "temps": "02:32:23",
+     "sexe": "F",
+     "posSexe": 4,
+     "cat": "ABS",
+     "posCat": 4,
+     "club": ""
+    },
+    {
+     "pos": 41,
+     "nom": "VAYERO, JORDI",
+     "temps": "02:33:02",
+     "sexe": "M",
+     "posSexe": 37,
+     "cat": "ABS",
+     "posCat": 37,
+     "club": ""
+    },
+    {
+     "pos": 42,
+     "nom": "PERPINYÀ CARBONELL, MIREIA",
+     "temps": "02:33:14",
+     "sexe": "F",
+     "posSexe": 5,
+     "cat": "ABS",
+     "posCat": 5,
+     "club": ""
+    },
+    {
+     "pos": 43,
+     "nom": "MONTES PABLOS, JUANJO",
+     "temps": "02:33:58",
+     "sexe": "M",
+     "posSexe": 38,
+     "cat": "ABS",
+     "posCat": 38,
+     "club": ""
+    },
+    {
+     "pos": 44,
+     "nom": "MARES FERNANDEZ, RAFA",
+     "temps": "02:35:57",
+     "sexe": "M",
+     "posSexe": 39,
+     "cat": "ABS",
+     "posCat": 39,
+     "club": ""
+    },
+    {
+     "pos": 45,
+     "nom": "PUIG RICH, NURIA",
+     "temps": "02:38:19",
+     "sexe": "F",
+     "posSexe": 6,
+     "cat": "ABS",
+     "posCat": 6,
+     "club": ""
+    },
+    {
+     "pos": 46,
+     "nom": "GARRIGA CASADEVALL, ALBERT",
+     "temps": "02:40:10",
+     "sexe": "M",
+     "posSexe": 40,
+     "cat": "ABS",
+     "posCat": 40,
+     "club": ""
+    },
+    {
+     "pos": 47,
+     "nom": "ARIMANY, FRANCESC",
+     "temps": "02:42:06",
+     "sexe": "M",
+     "posSexe": 41,
+     "cat": "ABS",
+     "posCat": 41,
+     "club": ""
+    },
+    {
+     "pos": 48,
+     "nom": "PALAU BARTRINA, DANI",
+     "temps": "02:46:38",
+     "sexe": "M",
+     "posSexe": 42,
+     "cat": "ABS",
+     "posCat": 42,
+     "club": ""
+    },
+    {
+     "pos": 49,
+     "nom": "TORRELLAS BONMATÍ, ORIOL",
+     "temps": "02:46:43",
+     "sexe": "M",
+     "posSexe": 43,
+     "cat": "ABS",
+     "posCat": 43,
+     "club": ""
+    },
+    {
+     "pos": 50,
+     "nom": "BARTOLOME CORTADA, ALBERT",
+     "temps": "02:47:08",
+     "sexe": "M",
+     "posSexe": 44,
+     "cat": "ABS",
+     "posCat": 44,
+     "club": ""
+    },
+    {
+     "pos": 51,
+     "nom": "BLANDIN, GAETAN",
+     "temps": "02:48:22",
+     "sexe": "M",
+     "posSexe": 45,
+     "cat": "ABS",
+     "posCat": 45,
+     "club": ""
+    },
+    {
+     "pos": 52,
+     "nom": "RAMIREZ LOZANO, LAURA",
+     "temps": "02:49:08",
+     "sexe": "F",
+     "posSexe": 7,
+     "cat": "ABS",
+     "posCat": 7,
+     "club": ""
+    },
+    {
+     "pos": 53,
+     "nom": "DANNTECK, CINTHIA",
+     "temps": "02:50:49",
+     "sexe": "F",
+     "posSexe": 8,
+     "cat": "ABS",
+     "posCat": 8,
+     "club": ""
+    },
+    {
+     "pos": 54,
+     "nom": "ROIG SALA, PAU",
+     "temps": "02:51:49",
+     "sexe": "M",
+     "posSexe": 46,
+     "cat": "ABS",
+     "posCat": 47,
+     "club": ""
+    },
+    {
+     "pos": 55,
+     "nom": "ROIG SALA, ISAAC",
+     "temps": "02:51:49",
+     "sexe": "M",
+     "posSexe": 47,
+     "cat": "ABS",
+     "posCat": 46,
+     "club": ""
+    },
+    {
+     "pos": 56,
+     "nom": "RIERA CASELLA, JOAN",
+     "temps": "02:54:53",
+     "sexe": "M",
+     "posSexe": 48,
+     "cat": "ABS",
+     "posCat": 48,
+     "club": ""
+    },
+    {
+     "pos": 57,
+     "nom": "POTERAS , NICOLETA",
+     "temps": "02:56:27",
+     "sexe": "F",
+     "posSexe": 9,
+     "cat": "ABS",
+     "posCat": 9,
+     "club": ""
+    },
+    {
+     "pos": 58,
+     "nom": "SALA, ANGEL",
+     "temps": "02:57:29",
+     "sexe": "M",
+     "posSexe": 49,
+     "cat": "ABS",
+     "posCat": 49,
+     "club": ""
+    },
+    {
+     "pos": 59,
+     "nom": "LLOVERAS, FRANCESC",
+     "temps": "02:58:20",
+     "sexe": "M",
+     "posSexe": 50,
+     "cat": "ABS",
+     "posCat": 50,
+     "club": ""
+    },
+    {
+     "pos": 60,
+     "nom": "SARQUELLA SUBIROS, CONSTANCI",
+     "temps": "02:58:27",
+     "sexe": "M",
+     "posSexe": 51,
+     "cat": "ABS",
+     "posCat": 51,
+     "club": ""
+    },
+    {
+     "pos": 61,
+     "nom": "GARCIA , NURIA",
+     "temps": "02:58:31",
+     "sexe": "F",
+     "posSexe": 10,
+     "cat": "ABS",
+     "posCat": 10,
+     "club": ""
+    },
+    {
+     "pos": 62,
+     "nom": "SERRA, NICO",
+     "temps": "02:59:11",
+     "sexe": "M",
+     "posSexe": 52,
+     "cat": "ABS",
+     "posCat": 52,
+     "club": ""
+    },
+    {
+     "pos": 63,
+     "nom": "CUARTANGO , JAIZKI",
+     "temps": "02:59:24",
+     "sexe": "M",
+     "posSexe": 53,
+     "cat": "ABS",
+     "posCat": 53,
+     "club": ""
+    },
+    {
+     "pos": 64,
+     "nom": "VANCEA CHIS, VALENTIN ALEXANDRU",
+     "temps": "03:01:37",
+     "sexe": "M",
+     "posSexe": 54,
+     "cat": "ABS",
+     "posCat": 54,
+     "club": ""
+    },
+    {
+     "pos": 65,
+     "nom": "PÈLACH NADAL, MÒNICA",
+     "temps": "03:04:13",
+     "sexe": "F",
+     "posSexe": 11,
+     "cat": "ABS",
+     "posCat": 11,
+     "club": ""
+    },
+    {
+     "pos": 66,
+     "nom": "NAJES QUEROL, JOSEP M.",
+     "temps": "03:05:31",
+     "sexe": "M",
+     "posSexe": 55,
+     "cat": "ABS",
+     "posCat": 55,
+     "club": ""
+    },
+    {
+     "pos": 67,
+     "nom": "VIDAL FELIU, JAUME",
+     "temps": "03:05:36",
+     "sexe": "M",
+     "posSexe": 56,
+     "cat": "ABS",
+     "posCat": 56,
+     "club": ""
+    },
+    {
+     "pos": 68,
+     "nom": "BOSCH FORNESA, CRISTINA",
+     "temps": "03:06:07",
+     "sexe": "F",
+     "posSexe": 12,
+     "cat": "ABS",
+     "posCat": 12,
+     "club": ""
+    },
+    {
+     "pos": 69,
+     "nom": "D??ARMENGOL PARTA, PAU",
+     "temps": "03:07:43",
+     "sexe": "M",
+     "posSexe": 57,
+     "cat": "ABS",
+     "posCat": 57,
+     "club": ""
+    },
+    {
+     "pos": 70,
+     "nom": "ALSINA QUER, JAUME",
+     "temps": "03:08:05",
+     "sexe": "M",
+     "posSexe": 58,
+     "cat": "ABS",
+     "posCat": 58,
+     "club": ""
+    },
+    {
+     "pos": 71,
+     "nom": "FERNÁNDEZ DUEÑAS , MIGUEL ANGEL",
+     "temps": "03:09:03",
+     "sexe": "M",
+     "posSexe": 59,
+     "cat": "ABS",
+     "posCat": 59,
+     "club": ""
+    },
+    {
+     "pos": 72,
+     "nom": "MARCHIONI, NATHALIE",
+     "temps": "03:11:05",
+     "sexe": "F",
+     "posSexe": 13,
+     "cat": "ABS",
+     "posCat": 13,
+     "club": ""
+    },
+    {
+     "pos": 73,
+     "nom": "HANNESS, DARREN",
+     "temps": "03:11:51",
+     "sexe": "M",
+     "posSexe": 60,
+     "cat": "ABS",
+     "posCat": 60,
+     "club": ""
+    },
+    {
+     "pos": 74,
+     "nom": "XAUS RAFI, JORDI",
+     "temps": "03:12:08",
+     "sexe": "M",
+     "posSexe": 61,
+     "cat": "ABS",
+     "posCat": 61,
+     "club": ""
+    },
+    {
+     "pos": 75,
+     "nom": "PEREZ, XAVIER",
+     "temps": "03:12:34",
+     "sexe": "M",
+     "posSexe": 62,
+     "cat": "ABS",
+     "posCat": 62,
+     "club": ""
+    },
+    {
+     "pos": 76,
+     "nom": "CASTRO, RAFAEL",
+     "temps": "03:14:24",
+     "sexe": "M",
+     "posSexe": 63,
+     "cat": "ABS",
+     "posCat": 63,
+     "club": ""
+    },
+    {
+     "pos": 77,
+     "nom": "JUAN PEIRÓ, VICENTE",
+     "temps": "03:14:58",
+     "sexe": "M",
+     "posSexe": 64,
+     "cat": "ABS",
+     "posCat": 64,
+     "club": ""
+    },
+    {
+     "pos": 78,
+     "nom": "RAMIÓ MIER, FRANCESC",
+     "temps": "03:15:24",
+     "sexe": "M",
+     "posSexe": 65,
+     "cat": "ABS",
+     "posCat": 65,
+     "club": ""
+    },
+    {
+     "pos": 79,
+     "nom": "SAMPIETRO VENTOSA, XAVI",
+     "temps": "03:19:45",
+     "sexe": "M",
+     "posSexe": 66,
+     "cat": "ABS",
+     "posCat": 66,
+     "club": ""
+    },
+    {
+     "pos": 80,
+     "nom": "RUNNERS, MENTE",
+     "temps": "03:21:17",
+     "sexe": "M",
+     "posSexe": 67,
+     "cat": "ABS",
+     "posCat": 67,
+     "club": ""
+    },
+    {
+     "pos": 81,
+     "nom": "GISPERT SAGET, MARC",
+     "temps": "03:22:37",
+     "sexe": "M",
+     "posSexe": 68,
+     "cat": "ABS",
+     "posCat": 68,
+     "club": ""
+    },
+    {
+     "pos": 82,
+     "nom": "MARTÍNEZ BARRIS, ANNA",
+     "temps": "03:22:38",
+     "sexe": "F",
+     "posSexe": 14,
+     "cat": "ABS",
+     "posCat": 14,
+     "club": ""
+    },
+    {
+     "pos": 83,
+     "nom": "DURAN BAHI, JOAN",
+     "temps": "03:24:18",
+     "sexe": "M",
+     "posSexe": 69,
+     "cat": "ABS",
+     "posCat": 69,
+     "club": ""
+    },
+    {
+     "pos": 84,
+     "nom": "D??ARMENGOL PARRA, ORIOL",
+     "temps": "03:25:23",
+     "sexe": "M",
+     "posSexe": 70,
+     "cat": "ABS",
+     "posCat": 70,
+     "club": ""
+    },
+    {
+     "pos": 85,
+     "nom": "PLANAS GOMEZ, ALBERT",
+     "temps": "03:26:40",
+     "sexe": "M",
+     "posSexe": 71,
+     "cat": "ABS",
+     "posCat": 71,
+     "club": ""
+    },
+    {
+     "pos": 86,
+     "nom": "SOLER, DAVID",
+     "temps": "03:27:20",
+     "sexe": "M",
+     "posSexe": 72,
+     "cat": "ABS",
+     "posCat": 72,
+     "club": ""
+    },
+    {
+     "pos": 87,
+     "nom": "VENUGO, JUAN",
+     "temps": "03:27:32",
+     "sexe": "M",
+     "posSexe": 73,
+     "cat": "ABS",
+     "posCat": 73,
+     "club": ""
+    },
+    {
+     "pos": 88,
+     "nom": "ROIG MARGARIT, RAMON",
+     "temps": "03:29:18",
+     "sexe": "M",
+     "posSexe": 74,
+     "cat": "ABS",
+     "posCat": 74,
+     "club": ""
+    },
+    {
+     "pos": 89,
+     "nom": "FONTDECABA DIAZ, JAIME",
+     "temps": "03:30:43",
+     "sexe": "M",
+     "posSexe": 75,
+     "cat": "ABS",
+     "posCat": 75,
+     "club": ""
+    },
+    {
+     "pos": 90,
+     "nom": "VARIN , SEBASTIEN",
+     "temps": "03:31:06",
+     "sexe": "M",
+     "posSexe": 76,
+     "cat": "ABS",
+     "posCat": 76,
+     "club": ""
+    },
+    {
+     "pos": 91,
+     "nom": "XARGAY BARDERA, JOSEP",
+     "temps": "03:35:50",
+     "sexe": "M",
+     "posSexe": 77,
+     "cat": "ABS",
+     "posCat": 77,
+     "club": ""
+    },
+    {
+     "pos": 92,
+     "nom": "COLOMER I SANS, JORDI",
+     "temps": "03:35:52",
+     "sexe": "M",
+     "posSexe": 78,
+     "cat": "ABS",
+     "posCat": 78,
+     "club": ""
+    },
+    {
+     "pos": 93,
+     "nom": "VERGARA, SANDRA",
+     "temps": "03:36:08",
+     "sexe": "F",
+     "posSexe": 15,
+     "cat": "ABS",
+     "posCat": 15,
+     "club": ""
+    },
+    {
+     "pos": 94,
+     "nom": "ERIC, ROYER",
+     "temps": "03:38:20",
+     "sexe": "M",
+     "posSexe": 79,
+     "cat": "ABS",
+     "posCat": 79,
+     "club": ""
+    },
+    {
+     "pos": 95,
+     "nom": "GERALDIBE, BOURSAUS",
+     "temps": "03:38:21",
+     "sexe": "F",
+     "posSexe": 16,
+     "cat": "ABS",
+     "posCat": 16,
+     "club": ""
+    },
+    {
+     "pos": 96,
+     "nom": "CARDONA MOREY, NÊRIA",
+     "temps": "03:38:56",
+     "sexe": "F",
+     "posSexe": 17,
+     "cat": "ABS",
+     "posCat": 17,
+     "club": ""
+    },
+    {
+     "pos": 97,
+     "nom": "PEÑALVER COBO, SERGI",
+     "temps": "03:38:58",
+     "sexe": "M",
+     "posSexe": 80,
+     "cat": "ABS",
+     "posCat": 80,
+     "club": ""
+    },
+    {
+     "pos": 98,
+     "nom": "HALSEY, LOUISE",
+     "temps": "03:41:00",
+     "sexe": "F",
+     "posSexe": 18,
+     "cat": "ABS",
+     "posCat": 18,
+     "club": ""
+    },
+    {
+     "pos": 99,
+     "nom": "PIMENTEL SEGURA, OSCAR",
+     "temps": "03:42:46",
+     "sexe": "M",
+     "posSexe": 81,
+     "cat": "ABS",
+     "posCat": 81,
+     "club": ""
+    },
+    {
+     "pos": 100,
+     "nom": "MARTINEZ GUERRERO, SANDRA",
+     "temps": "03:43:42",
+     "sexe": "F",
+     "posSexe": 19,
+     "cat": "ABS",
+     "posCat": 19,
+     "club": ""
+    },
+    {
+     "pos": 101,
+     "nom": "SCHIBI GARCIA, LIDIA",
+     "temps": "03:43:46",
+     "sexe": "F",
+     "posSexe": 20,
+     "cat": "ABS",
+     "posCat": 20,
+     "club": ""
+    },
+    {
+     "pos": 102,
+     "nom": "GAYÀ BOSCH , SÒNIA",
+     "temps": "03:43:56",
+     "sexe": "F",
+     "posSexe": 21,
+     "cat": "ABS",
+     "posCat": 21,
+     "club": ""
+    },
+    {
+     "pos": 103,
+     "nom": "BERNET ROYO, ARNAU",
+     "temps": "03:44:39",
+     "sexe": "M",
+     "posSexe": 82,
+     "cat": "ABS",
+     "posCat": 82,
+     "club": ""
+    },
+    {
+     "pos": 104,
+     "nom": "LABRADA PANOSA, ALEXANDRA",
+     "temps": "03:45:11",
+     "sexe": "F",
+     "posSexe": 22,
+     "cat": "ABS",
+     "posCat": 22,
+     "club": ""
+    },
+    {
+     "pos": 105,
+     "nom": "NAVARRO BRÍA, SIMÓ",
+     "temps": "03:45:27",
+     "sexe": "M",
+     "posSexe": 83,
+     "cat": "ABS",
+     "posCat": 83,
+     "club": ""
+    },
+    {
+     "pos": 106,
+     "nom": "HOYO ALVAREZ, GUILLEM",
+     "temps": "03:45:28",
+     "sexe": "M",
+     "posSexe": 84,
+     "cat": "ABS",
+     "posCat": 84,
+     "club": ""
+    },
+    {
+     "pos": 107,
+     "nom": "VALLS GAMBUS, ORIOL",
+     "temps": "03:45:28",
+     "sexe": "M",
+     "posSexe": 85,
+     "cat": "ABS",
+     "posCat": 85,
+     "club": ""
+    },
+    {
+     "pos": 108,
+     "nom": "EGEA SAYÓ, LÍDIA",
+     "temps": "03:47:09",
+     "sexe": "F",
+     "posSexe": 23,
+     "cat": "ABS",
+     "posCat": 23,
+     "club": ""
+    },
+    {
+     "pos": 109,
+     "nom": "GRACIA IGLESIAS, PEPI",
+     "temps": "03:47:24",
+     "sexe": "F",
+     "posSexe": 24,
+     "cat": "ABS",
+     "posCat": 24,
+     "club": ""
+    },
+    {
+     "pos": 110,
+     "nom": "SERRADELL PUMAREDA, ANNA",
+     "temps": "03:47:25",
+     "sexe": "F",
+     "posSexe": 25,
+     "cat": "ABS",
+     "posCat": 25,
+     "club": ""
+    },
+    {
+     "pos": 111,
+     "nom": "TURRÓ MARQUÈS , RAÜL",
+     "temps": "03:47:43",
+     "sexe": "M",
+     "posSexe": 86,
+     "cat": "ABS",
+     "posCat": 86,
+     "club": ""
+    },
+    {
+     "pos": 112,
+     "nom": "NAVARRO DE HARO, JOAN CARLES",
+     "temps": "03:50:05",
+     "sexe": "M",
+     "posSexe": 87,
+     "cat": "ABS",
+     "posCat": 87,
+     "club": ""
+    },
+    {
+     "pos": 113,
+     "nom": "ROIGÉ FERRER, MERCÈ",
+     "temps": "03:50:05",
+     "sexe": "F",
+     "posSexe": 26,
+     "cat": "ABS",
+     "posCat": 26,
+     "club": ""
+    },
+    {
+     "pos": 114,
+     "nom": "PONS TRIAY, GUIDA",
+     "temps": "03:53:08",
+     "sexe": "F",
+     "posSexe": 27,
+     "cat": "ABS",
+     "posCat": 27,
+     "club": ""
+    },
+    {
+     "pos": 115,
+     "nom": "DE DIEGO, QUIM",
+     "temps": "03:59:24",
+     "sexe": "M",
+     "posSexe": 88,
+     "cat": "ABS",
+     "posCat": 88,
+     "club": ""
+    }
+   ]
+  }
+ ]
+}

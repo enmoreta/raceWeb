@@ -1,0 +1,15 @@
+{
+  "name": "trail-balco-emporda",
+  "private": true,
+  "type": "module",
+  "description": "Web estàtica del Trail Balcó de l'Empordà: dades en JSON, pàgines generades i Tailwind",
+  "scripts": {
+    "build": "node src/build.mjs && npx @tailwindcss/cli -i src/input.css -o dist/css/site.css --minify",
+    "serve": "node src/serve.mjs",
+    "classificacions": "node src/importa-classificacions.mjs",
+    "dev": "npm run build && npm run serve"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5"
+  }
+}

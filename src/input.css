@@ -1,0 +1,40 @@
+/* Estils de la web: Tailwind 4 amb els colors de la cursa.
+   Només es generen les classes que apareixen a les plantilles (src/*.mjs). */
+@import "tailwindcss" source(none);
+@source "./";
+
+@theme {
+  /* Terra: el color de la terra i de les roques de Verdera. Botons i destacats */
+  --color-terra-50: #fdf4ee;
+  --color-terra-100: #fae4d5;
+  --color-terra-200: #f3c6a9;
+  --color-terra-300: #eaa074;
+  --color-terra-400: #df7742;
+  --color-terra-500: #c85a27;
+  --color-terra-600: #a8461f;
+  --color-terra-700: #87371c;
+  --color-terra-800: #6c2f1c;
+  --color-terra-900: #592819;
+
+  /* Verdera: el verd fosc de la serra. Text, capçaleres i fons */
+  --color-verdera-50: #f2f7f4;
+  --color-verdera-100: #dfece4;
+  --color-verdera-200: #c0d9ca;
+  --color-verdera-300: #95bea7;
+  --color-verdera-400: #679d81;
+  --color-verdera-500: #468064;
+  --color-verdera-600: #34664f;
+  --color-verdera-700: #2a5241;
+  --color-verdera-800: #234236;
+  --color-verdera-900: #1d372d;
+  --color-verdera-950: #0f1f19;
+
+  --color-pedra: #faf8f5;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, "Avenir Next", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}

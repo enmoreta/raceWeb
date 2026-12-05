@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><path id="a-dalt" d="M30 100 A70 70 0 0 1 170 100"/><path id="a-baix" d="M24 100 A76 76 0 0 0 176 100"/></defs>
+  <circle cx="100" cy="100" r="96" fill="#1d372d"/>
+  <circle cx="100" cy="100" r="58" fill="#faf8f5"/>
+  <clipPath id="a-clip"><circle cx="100" cy="100" r="58"/></clipPath>
+  <g clip-path="url(#a-clip)">
+    <circle cx="128" cy="78" r="11" fill="#c85a27" opacity=".9"/>
+    <rect x="40" y="112" width="120" height="50" fill="#3b82a6" opacity=".35"/>
+    <path d="M40 132 L70 104 L84 112 L104 82 L112 86 L118 78 L124 86 L160 118 L160 160 L40 160 Z" fill="#468064"/>
+    <path d="M110 86 h4 v-5 h2 v5 h3 v-7 h2 v7 h3 v4 h-14 Z" fill="#1d372d"/>
+    <path d="M40 150 L68 124 L90 132 L118 104 L160 138 L160 160 L40 160 Z" fill="#1d372d"/>
+    <path d="M58 158 C74 146 70 138 88 134 S108 120 116 92" fill="none" stroke="#c85a27" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round"/>
+  </g>
+  <text font-family="'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif" font-size="15" font-weight="800" fill="#faf8f5" letter-spacing="2"><textPath href="#a-dalt" startOffset="50%" text-anchor="middle">TRAIL BALCÓ</textPath></text>
+  <text font-family="'Segoe UI Variable Display','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="700" fill="#eaa074" letter-spacing="2"><textPath href="#a-baix" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">DE L'EMPORDÀ</textPath></text>
+</svg>

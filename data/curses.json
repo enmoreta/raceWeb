@@ -1,0 +1,156 @@
+{
+  "productes": {
+    "cursa": ["Aigua", "Coca-cola", "Aquarius", "Plàtan", "Taronja", "Fuet", "Xocolata", "Llaminadures"],
+    "final": ["Aigua", "Coca-cola", "Aquarius", "Plàtan", "Taronja", "Fuet", "Xocolata", "Llaminadures", "Cervesa", "Entrepà"],
+    "final-jove": ["Aigua", "Coca-cola", "Aquarius", "Plàtan", "Taronja", "Fuet", "Xocolata", "Llaminadures", "Entrepà"]
+  },
+  "curses": [
+    {
+      "slug": "trail",
+      "nom": "Trail",
+      "edicio": "VII",
+      "dia": "2027-02-21",
+      "sortida": "09:00",
+      "distanciaKm": 19,
+      "desnivell": 1500,
+      "track": "trail.gpx",
+      "marcatge": { "nom": "Cintes vermelles", "color": "#dc2626" },
+      "resum": "La cursa reina: tècnica i exigent, pels llocs més emblemàtics de la muntanya de Verdera.",
+      "descripcio": [
+        "Un festival per als amants de la muntanya: un recorregut tan tècnic com exigent, amb pas per Sant Pere de Rodes.",
+        "Una autèntica muntanya russa, ideal per a qui viu amb passió les curses de muntanya."
+      ],
+      "preus": [
+        { "concepte": "Online fins al 19/2/2027", "preu": 15 },
+        { "concepte": "Presencial", "preu": 20 }
+      ],
+      "samarreta": true,
+      "recollida": "Dissabte de 18:00 a 20:00 al soterrani del Centre Cívic, o diumenge de 8:00 a 8:55 a la Font Mallola.",
+      "ruta": ["Palau-saverdera (Font Mallola)", "Sant Pere de Rodes", "Mas Ventós", "Sant Onofre", "Mas Ventós", "Bosc de la Margalla", "Creu Blanca", "Palau-saverdera (Font Mallola)"],
+      "tempsTall": [
+        { "lloc": "Sant Pere de Rodes", "temps": "1 h 35 min" },
+        { "lloc": "Sant Onofre", "temps": "2 h 45 min" },
+        { "lloc": "Bosc de la Margalla", "temps": "4 h" },
+        { "lloc": "Arribada", "temps": "5 h" }
+      ],
+      "avituallaments": [
+        { "km": 6.5, "lloc": "Sant Pere de Rodes", "productes": "cursa" },
+        { "km": 10, "lloc": "Sant Onofre", "productes": "cursa" },
+        { "km": 14, "lloc": "Bosc de la Margalla", "productes": "cursa" },
+        { "km": 19, "lloc": "Font Mallola", "productes": "final" }
+      ],
+      "places": 100,
+      "edat": "A partir de 18 anys.",
+      "premis": ["General absoluta femenina i masculina (1r, 2n i 3r)", "Veterà femení i masculí, nascuts el 1982 o abans (1r)", "Local femení i masculí, empadronats a Palau-saverdera (1r)"]
+    },
+    {
+      "slug": "expres",
+      "nom": "Exprés",
+      "dia": "2027-02-21",
+      "sortida": "09:00",
+      "distanciaKm": 12,
+      "desnivell": 900,
+      "track": "expres.gpx",
+      "marcatge": { "nom": "Cintes grogues", "color": "#facc15" },
+      "resum": "Curta però intensa: 900 metres de desnivell en 12 km, amb pas per Sant Pere de Rodes.",
+      "descripcio": [
+        "Nou recorregut: una ruta curta però exigent, que comparteix la primera part amb la Trail i s'enfila fins a Sant Pere de Rodes. Després passa pel Mas Ventós i el Bosc de la Margalla abans de tornar a Palau-saverdera.",
+        "Pensada per a qui sent de debò l'esperit de les curses de muntanya i vol una bona dosi de desnivell en pocs quilòmetres."
+      ],
+      "preus": [
+        { "concepte": "Online fins al 19/2/2027", "preu": 15 },
+        { "concepte": "Presencial", "preu": 20 }
+      ],
+      "samarreta": true,
+      "recollida": "Dissabte de 18:00 a 20:00 al soterrani del Centre Cívic, o diumenge de 8:00 a 8:55 a la Font Mallola.",
+      "ruta": ["Palau-saverdera (Font Mallola)", "Sant Pere de Rodes", "Mas Ventós", "Bosc de la Margalla", "Palau-saverdera (Font Mallola)"],
+      "tempsTall": [
+        { "lloc": "Sant Pere de Rodes", "temps": "1 h 35 min" },
+        { "lloc": "Bosc de la Margalla", "temps": "4 h" },
+        { "lloc": "Arribada", "temps": "5 h" }
+      ],
+      "avituallaments": [
+        { "km": 6.5, "lloc": "Sant Pere de Rodes", "productes": "cursa" },
+        { "km": 9.5, "lloc": "Bosc de la Margalla", "productes": "cursa" },
+        { "km": 12, "lloc": "Font Mallola", "productes": "final" }
+      ],
+      "places": 200,
+      "edat": "A partir de 16 anys. Els menors de 18 anys han de portar l'autorització signada dels pares o tutors.",
+      "premis": ["General absoluta femenina i masculina (1r, 2n i 3r)", "Veterà femení i masculí, nascuts el 1982 o abans (1r)", "Local femení i masculí, empadronats a Palau-saverdera (1r)"]
+    },
+    {
+      "slug": "mini",
+      "nom": "Mini",
+      "edicio": "II",
+      "dia": "2027-02-21",
+      "sortida": "09:30",
+      "distanciaKm": 7,
+      "desnivell": 450,
+      "track": "mini.gpx",
+      "marcatge": { "nom": "Cintes del Consell Esportiu de l'Alt Empordà" },
+      "resum": "La cursa del jovent de 12 a 17 anys, amb sortida exclusiva i dins del circuit juvenil del Consell.",
+      "descripcio": [
+        "Una cursa per al jovent d'entre 12 i 17 anys, amb sortida exclusiva. Forma part del circuit juvenil de curses per muntanya del Consell Esportiu de l'Alt Empordà.",
+        "Agafa el millor de la Marxa, que porta fins a l'ermita de Sant Onofre, i continua cap al Bosc de la Margalla abans de tornar a la Font Mallola."
+      ],
+      "preus": [{ "concepte": "Online i presencial", "preu": 10 }],
+      "samarreta": true,
+      "recollida": "Dissabte de 18:00 a 20:00 al soterrani del Centre Cívic, o diumenge de 9:05 a 9:25 a la Font Mallola.",
+      "ruta": ["Palau-saverdera (Font Mallola)", "Sant Onofre", "Bosc de la Margalla", "Palau-saverdera (Font Mallola)"],
+      "tempsTall": [{ "lloc": "Arribada", "temps": "2 h" }],
+      "avituallaments": [
+        { "km": 2.5, "lloc": "Sant Onofre", "productes": "cursa" },
+        { "km": 5, "lloc": "Bosc de la Margalla", "productes": "cursa" },
+        { "km": 7, "lloc": "Font Mallola", "productes": "final-jove" }
+      ],
+      "places": 50,
+      "edat": "D'entre 12 i 17 anys. Cal portar l'autorització signada dels pares o tutors.",
+      "premis": ["Sub-18 femení i masculí (1r, 2n i 3r), lliurats pel Consell Esportiu de l'Alt Empordà"]
+    },
+    {
+      "slug": "marxa",
+      "nom": "Marxa",
+      "edicio": "XII",
+      "dia": "2027-02-21",
+      "sortida": "10:00",
+      "distanciaKm": 6,
+      "desnivell": 365,
+      "track": "marxa.gpx",
+      "competitiva": false,
+      "marcatge": { "nom": "Cintes morades", "color": "#9333ea" },
+      "resum": "La ruta clàssica i familiar fins a l'ermita de Sant Onofre, el balcó que dona nom a la cursa.",
+      "descripcio": [
+        "La ruta clàssica que ens porta de Palau fins a l'ermita de Sant Onofre, des d'on podrem apreciar les millors vistes de la plana de l'Empordà: un veritable balcó que dona nom a la cursa.",
+        "Un recorregut apte per a totes les edats. No és competitiva: es vol recuperar l'esperit dels orígens i oferir una passejada per gaudir del paisatge de la serra de Verdera."
+      ],
+      "preus": [
+        { "concepte": "Adults, online fins al 19/2/2027", "preu": 15 },
+        { "concepte": "Adults, presencial", "preu": 20 },
+        { "concepte": "Menors d'edat (online i presencial)", "preu": 10 }
+      ],
+      "samarreta": true,
+      "recollida": "Dissabte de 18:00 a 20:00 al soterrani del Centre Cívic, o diumenge de 9:35 a 9:55 a la Font Mallola.",
+      "ruta": ["Palau-saverdera (Font Mallola)", "Sant Onofre", "Mas Ventós", "Palau-saverdera (Font Mallola)"],
+      "tempsTall": [{ "lloc": "Arribada", "temps": "4 h" }],
+      "avituallaments": [
+        { "km": 2.5, "lloc": "Sant Onofre", "productes": "cursa" },
+        { "km": 6, "lloc": "Font Mallola", "productes": "final" }
+      ],
+      "places": 200,
+      "edat": "Sense límit d'edat. Els menors de 18 anys han de portar l'autorització dels pares o tutors, i els menors de 12 anys han d'anar sempre acompanyats d'un adult.",
+      "notes": ["No hi ha registre de temps ni premis."]
+    },
+    {
+      "slug": "infantil",
+      "nom": "Kids",
+      "dia": "2027-02-20",
+      "sortida": "10:00",
+      "resum": "Les curses dels més petits, dins del circuit de curses de muntanya infantils del Consell Esportiu de l'Alt Empordà.",
+      "descripcio": [
+        "Les curses infantils formen part del circuit de curses de muntanya infantils del Consell Esportiu de l'Alt Empordà. Es fan al Mas Cusí i l'entrega de premis és a les 12:00.",
+        "Trobareu els recorreguts, les categories i les inscripcions a la web del Consell."
+      ],
+      "externa": true
+    }
+  ]
+}
