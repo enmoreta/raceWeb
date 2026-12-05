@@ -12,10 +12,18 @@ Totes les comandes porten `-C C:\Codi\TrailBalcoEmporda`, així que funcionen de
 
 ## Abans de començar
 
-Si algú ha canviat alguna cosa a GitHub (des de la web o des d'un altre ordinador), primer baixa-ho:
+Si algú ha canviat alguna cosa a GitHub (des de la web o des d'un altre ordinador), baixa-ho **abans de tocar cap fitxer**:
 
 ```powershell
 git -C C:\Codi\TrailBalcoEmporda pull
+```
+
+Si ja has començat a editar i git no et deixa fer el `pull` (et parla de `stash`), no passa res: segueix els passos de [Publicar els canvis](#publicar-els-canvis), que fan el `pull` després del commit.
+
+Perquè el `pull` no creï commits «Merge…» quan hi ha canvis a GitHub, configura-ho un sol cop:
+
+```powershell
+git -C C:\Codi\TrailBalcoEmporda config pull.rebase true
 ```
 
 ## Veure la web al teu ordinador
@@ -46,7 +54,19 @@ git -C C:\Codi\TrailBalcoEmporda add .
 git -C C:\Codi\TrailBalcoEmporda commit -m "<PosarCommitSubject>"
 ```
 
-3. Puja'ls a GitHub. En un parell de minuts la web queda publicada a https://enmoreta.github.io/raceWeb/:
+3. Baixa el que hi hagi de nou a GitHub. El teu commit queda al damunt:
+
+```powershell
+git -C C:\Codi\TrailBalcoEmporda pull --rebase
+```
+
+Si diu que hi ha un **conflicte** (algú ha canviat les mateixes línies que tu), no facis res més i demana ajuda. Per tornar a com estava abans del `pull`:
+
+```powershell
+git -C C:\Codi\TrailBalcoEmporda rebase --abort
+```
+
+4. Puja'ls a GitHub. En un parell de minuts la web queda publicada a https://enmoreta.github.io/raceWeb/:
 
 ```powershell
 git -C C:\Codi\TrailBalcoEmporda push
