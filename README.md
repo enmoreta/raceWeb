@@ -44,7 +44,22 @@ Per preparar una edició nova: canvia l'any, els dies i l'enllaç d'inscripcions
 
 ## Publicar
 
-Cada push a `main` executa `.github/workflows/pages.yml`, que genera la web i la publica a GitHub Pages. Al repositori, cal triar **Settings › Pages › Source: GitHub Actions**. Per fer servir un domini propi (per exemple `balcoemporda.cat`), afegeix `public/CNAME` amb el domini i configura'l al registrador.
+Cada push a `main` executa `.github/workflows/pages.yml`, que genera la web i la publica a GitHub Pages (https://enmoreta.github.io/raceWeb/). Al repositori, cal triar **Settings › Pages › Source: GitHub Actions**.
+
+### Domini propi
+
+Com que es publica amb GitHub Actions, el domini es configura només a GitHub: no cal cap fitxer `CNAME` al repositori (amb Actions, GitHub no el fa servir).
+
+1. Al registrador del domini (per exemple `trailbalcoemporda.cat`), afegeix-hi aquests registres DNS:
+   - Quatre registres **A** a l'arrel: `185.199.108.153`, `185.199.109.153`, `185.199.110.153` i `185.199.111.153`.
+   - Un **CNAME** de `www` a `enmoreta.github.io`.
+2. Al repositori, a **Settings › Pages › Custom domain**, escriu el domini i desa'l.
+3. Quan la comprovació surti en verd, marca **Enforce HTTPS**. El certificat pot trigar fins a una hora.
+4. A la configuració del compte de GitHub, a **Settings › Pages › Verified domains**, verifica el domini. Així cap altre repositori no el pot fer servir.
+
+El domini s'hauria de registrar a nom de l'associació i amb el seu correu.
+
+Quan hi hagi domini, cal fer absoluta l'adreça de `og:image` a `src/plantilles.mjs`, perquè la imatge surti en compartir enllaços.
 
 ## Pendent de decidir amb l'organització
 
