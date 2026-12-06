@@ -40,7 +40,6 @@
         { "km": 14, "lloc": "Bosc de la Margalla", "productes": "cursa" },
         { "km": 19, "lloc": "Font Mallola", "productes": "final" }
       ],
-      "places": 100,
       "edat": "A partir de 18 anys.",
       "premis": ["General absoluta femenina i masculina (1r, 2n i 3r)", "Veterà femení i masculí, nascuts el 1982 o abans (1r)", "Local femení i masculí, empadronats a Palau-saverdera (1r)"]
     },
@@ -75,7 +74,6 @@
         { "km": 9.5, "lloc": "Bosc de la Margalla", "productes": "cursa" },
         { "km": 12, "lloc": "Font Mallola", "productes": "final" }
       ],
-      "places": 200,
       "edat": "A partir de 16 anys. Els menors de 18 anys han de portar l'autorització signada dels pares o tutors.",
       "premis": ["General absoluta femenina i masculina (1r, 2n i 3r)", "Veterà femení i masculí, nascuts el 1982 o abans (1r)", "Local femení i masculí, empadronats a Palau-saverdera (1r)"]
     },
@@ -104,7 +102,6 @@
         { "km": 5, "lloc": "Bosc de la Margalla", "productes": "cursa" },
         { "km": 7, "lloc": "Font Mallola", "productes": "final-jove" }
       ],
-      "places": 50,
       "edat": "D'entre 12 i 17 anys. Cal portar l'autorització signada dels pares o tutors.",
       "premis": ["Sub-18 femení i masculí (1r, 2n i 3r), lliurats pel Consell Esportiu de l'Alt Empordà"]
     },
@@ -137,7 +134,6 @@
         { "km": 2.5, "lloc": "Sant Onofre", "productes": "cursa" },
         { "km": 6, "lloc": "Font Mallola", "productes": "final" }
       ],
-      "places": 200,
       "edat": "Sense límit d'edat. Els menors de 18 anys han de portar l'autorització dels pares o tutors, i els menors de 12 anys han d'anar sempre acompanyats d'un adult.",
       "notes": ["No hi ha registre de temps ni premis."]
     },
