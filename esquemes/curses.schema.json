@@ -35,6 +35,7 @@
           "track": { "type": "string", "pattern": "\\.gpx$", "description": "Fitxer GPX de data/tracks." },
           "competitiva": { "type": "boolean", "description": "false si no és competitiva (sense temps ni premis)." },
           "externa": { "type": "boolean", "description": "true si l'organitza una altra entitat: només calen nom, dia, sortida, resum i descripció." },
+          "web": { "type": "string", "pattern": "^https?://", "description": "Opcional: web pròpia de la cursa (per exemple la de la Kids). Surt un botó a la seva pàgina. Quan hi hagi domini: https://kids.balcoemporda.cat/" },
           "marcatge": {
             "type": "object",
             "additionalProperties": false,

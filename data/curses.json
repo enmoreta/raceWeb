@@ -145,9 +145,10 @@
       "resum": "Les curses dels més petits, dins del circuit de curses de muntanya infantils del Consell Esportiu de l'Alt Empordà.",
       "descripcio": [
         "Les curses infantils formen part del circuit de curses de muntanya infantils del Consell Esportiu de l'Alt Empordà. Es fan al Mas Cusí i l'entrega de premis és a les 12:00.",
-        "Trobareu els recorreguts, les categories i les inscripcions a la web del Consell."
+        "Les categories (de Sub-6 a Sub-14), els recorreguts i tota la informació per a les famílies són a la web de la Kids."
       ],
-      "externa": true
+      "externa": true,
+      "web": "https://enmoreta.github.io/kidsWeb/"
     }
   ]
 }

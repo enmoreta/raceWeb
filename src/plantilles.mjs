@@ -364,7 +364,7 @@ export function cursa({ edicio, curses, productes, perfil, c }) {
   if (c.externa) {
     const cos = `${capcalera}
 <div class="relative mx-auto -mt-16 max-w-3xl px-4">
-  ${bloc("La cursa dels més petits", c.descripcio.map((p) => `<p class="mt-3 text-verdera-800 first:mt-0">${esc(p)}</p>`).join("") + `<p class="mt-4 font-medium text-verdera-700">${esc(majuscula(data(c.dia)))}, a les ${esc(c.sortida)} h</p>`)}
+  ${bloc("La cursa dels més petits", c.descripcio.map((p) => `<p class="mt-3 text-verdera-800 first:mt-0">${esc(p)}</p>`).join("") + `<p class="mt-4 font-medium text-verdera-700">${esc(majuscula(data(c.dia)))}, a les ${esc(c.sortida)} h</p>` + (c.web ? `<a href="${esc(c.web)}" class="mt-6 inline-flex items-center gap-2 rounded-full bg-terra-500 px-6 py-3 font-semibold text-white shadow-sm hover:bg-terra-600">Tota la informació a la web de la ${esc(c.nom)} →</a>` : ""))}
 </div>`;
     return pagina({ edicio, curses, actiu: `cursa-${c.slug}`, titol: c.nom, descripcio: c.resum, cos });
   }

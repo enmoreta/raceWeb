@@ -73,7 +73,7 @@ La previsió és un sol domini per a l'associació, `balcoemporda.cat`, amb la s
 
 L'adreça actual (`enmoreta.github.io/raceWeb/`) continuarà funcionant: GitHub la redirigeix al domini nou.
 
-Els enllaços a la pàgina de l'associació (`organitza.web` a `data/edicio.json` i l'entitat de l'associació a `data/organitzacio.json`) apunten ara a `https://enmoreta.github.io/assWeb/`. Quan el domini funcioni, es poden canviar per `https://balcoemporda.cat/`; mentrestant, també es redirigeixen sols.
+Els enllaços a la pàgina de l'associació (`organitza.web` a `data/edicio.json` i l'entitat de l'associació a `data/organitzacio.json`) apunten ara a `https://enmoreta.github.io/assWeb/`. Quan el domini funcioni, es poden canviar per `https://balcoemporda.cat/`; mentrestant, també es redirigeixen sols. El mateix amb la Kids: `web` de la cursa `infantil` a `data/curses.json` apunta a `https://enmoreta.github.io/kidsWeb/` i passarà a ser `https://kids.balcoemporda.cat/`.
 
 El domini s'hauria de registrar a nom de l'associació i amb el seu correu. El registre del `.cat` té una oferta per a entitats sense ànim de lucre (6 € l'any + IVA, també a les renovacions): cal demanar el codi a domini.cat **abans** de registrar el domini.
 

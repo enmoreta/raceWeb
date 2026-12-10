@@ -56,6 +56,7 @@ for (const c of curses) {
   if (slugs.has(c.slug)) errors.push(`${on}: slug repetit`);
   slugs.add(c.slug);
   if (!edicio.dies.includes(c.dia)) errors.push(`${on}: el dia ${c.dia} no és cap dels dies de l'edició`);
+  if (c.web && !/^https?:\/\//.test(c.web)) errors.push(`${on}: l'enllaç «web» ha de començar per https://`);
   if (c.externa) continue;
   for (const camp of ["distanciaKm", "desnivell", "preus", "recollida", "tempsTall", "avituallaments", "edat"])
     if (c[camp] === undefined) errors.push(`${on}: falta ${camp}`);
