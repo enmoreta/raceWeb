@@ -58,7 +58,15 @@
         { "text": "Font Mallola al mapa", "url": "https://maps.app.goo.gl/tkPaK1bhFt6erNuK9" }
       ]
     },
-    { "titol": "Aparcament", "text": "Hi ha zones d'aparcament a menys de 5 minuts a peu de la sortida." },
+    {
+      "titol": "Aparcament",
+      "text": "Hi ha zones d'aparcament a menys de 5 minuts a peu de la sortida.",
+      "enllacos": [
+        { "text": "Avinguda Mas Oriol", "url": "https://maps.app.goo.gl/k384ssnwzMeDvJ4w7" },
+        { "text": "Escola Martí Inglés", "url": "https://maps.app.goo.gl/nVbmmBVv531Q8LeM9" },
+        { "text": "Aparcament Municipal", "url": "https://maps.app.goo.gl/PS18DJrw4Sq1zAQEA" }
+      ]
+    },
     { "titol": "Lavabos", "text": "Al soterrani del Centre Cívic." },
     { "titol": "Guarda-roba i guarda-claus", "text": "A la zona de sortida i arribada, al costat de l'avituallament. Si deixeu roba, dueu-la dins d'una bossa." },
     { "titol": "Servei mèdic", "text": "Hi haurà una ambulància amb tècnics sanitaris a la zona de sortida i arribada, i farmacioles als avituallaments." },
