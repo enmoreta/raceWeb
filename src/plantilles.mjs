@@ -6,6 +6,7 @@ export const esc = (s) =>
 
 const num = (n) => n.toLocaleString("ca");
 const majuscula = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const minuscula = (s) => s.charAt(0).toLowerCase() + s.slice(1); // només la primera lletra, per respectar els noms propis
 const euros = (n) => `${num(n)} €`;
 const data = (iso, opcions = { weekday: "long", day: "numeric", month: "long", year: "numeric" }) =>
   new Intl.DateTimeFormat("ca", { ...opcions, timeZone: "Europe/Madrid" }).format(new Date(`${iso}T12:00:00`));
@@ -222,7 +223,7 @@ export function inici({ edicio, curses }) {
       (i) => `<div class="rounded-2xl bg-white p-6 shadow-sm">
       <h3 class="font-semibold text-verdera-900">${esc(i.titol)}</h3>
       <p class="mt-2 text-sm text-verdera-700">${esc(i.text)}</p>
-      ${i.titol === "Marcatge" ? `<ul class="mt-3 space-y-1 text-sm">${curses.filter((c) => c.marcatge).map((c) => `<li class="flex items-center gap-2">${puntColor(c.marcatge)}<span class="font-medium text-verdera-900">${esc(c.nom)}:</span> <span class="text-verdera-700">${esc(c.marcatge.nom.toLowerCase())}</span></li>`).join("")}</ul>` : ""}
+      ${i.titol === "Marcatge" ? `<ul class="mt-3 space-y-1 text-sm">${curses.filter((c) => c.marcatge).map((c) => `<li class="flex items-center gap-2">${puntColor(c.marcatge)}<span class="font-medium text-verdera-900">${esc(c.nom)}:</span> <span class="text-verdera-700">${esc(minuscula(c.marcatge.nom))}</span></li>`).join("")}</ul>` : ""}
       ${(i.enllacos ?? []).map((e) => `<a href="${esc(e.url)}" class="mt-2 mr-3 inline-block text-sm font-semibold text-terra-600 hover:underline">${esc(e.text)} →</a>`).join("")}
     </div>`
     )
