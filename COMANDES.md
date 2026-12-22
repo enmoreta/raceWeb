@@ -66,7 +66,7 @@ Si diu que hi ha un **conflicte** (algú ha canviat les mateixes línies que tu)
 git -C C:\Codi\TrailBalcoEmporda rebase --abort
 ```
 
-4. Puja'ls a GitHub. En un parell de minuts la web queda publicada a https://enmoreta.github.io/raceWeb/:
+4. Puja'ls a GitHub. En un parell de minuts la web queda publicada a https://trail.balcoemporda.cat/:
 
 ```powershell
 git -C C:\Codi\TrailBalcoEmporda push

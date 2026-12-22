@@ -58,26 +58,13 @@ Per preparar una edició nova: canvia l'any, els dies i l'enllaç d'inscripcions
 
 ## Publicar
 
-Cada push a `main` executa `.github/workflows/pages.yml`, que genera la web i la publica a GitHub Pages (https://enmoreta.github.io/raceWeb/). Al repositori, cal triar **Settings › Pages › Source: GitHub Actions**.
+Cada push a `main` executa `.github/workflows/pages.yml`, que genera la web i la publica a GitHub Pages (https://trail.balcoemporda.cat/). Al repositori, cal triar **Settings › Pages › Source: GitHub Actions**.
 
 ### Domini propi
 
 Com que es publica amb GitHub Actions, el domini es configura només a GitHub: no cal cap fitxer `CNAME` al repositori (amb Actions, GitHub no el fa servir).
 
-La previsió és un sol domini per a l'associació, `balcoemporda.cat`, amb la seva pàgina de presentació a l'arrel (repositori i projecte `C:\Codi\BalcoEmporda`) i aquesta web al subdomini **`trail.balcoemporda.cat`**. Els passos complets i la taula de registres DNS són al README d'aquell projecte. Per a aquesta web només cal:
-
-1. Al registrador, un registre **CNAME** de `trail` a `enmoreta.github.io`.
-2. En aquest repositori, a **Settings › Pages › Custom domain**, escriu `trail.balcoemporda.cat` i desa'l.
-3. Quan la comprovació surti en verd, marca **Enforce HTTPS**. El certificat pot trigar fins a una hora.
-4. A la configuració del compte de GitHub, a **Settings › Pages › Verified domains**, verifica `balcoemporda.cat`. Així cap altre repositori no pot fer servir el domini ni els seus subdominis.
-
-L'adreça actual (`enmoreta.github.io/raceWeb/`) continuarà funcionant: GitHub la redirigeix al domini nou.
-
-Els enllaços a la pàgina de l'associació (`organitza.web` a `data/edicio.json` i l'entitat de l'associació a `data/organitzacio.json`) apunten ara a `https://enmoreta.github.io/assWeb/`. Quan el domini funcioni, es poden canviar per `https://balcoemporda.cat/`; mentrestant, també es redirigeixen sols. El mateix amb la Kids: `web` de la cursa `infantil` a `data/curses.json` apunta a `https://enmoreta.github.io/kidsWeb/` i passarà a ser `https://kids.balcoemporda.cat/`.
-
-El domini s'hauria de registrar a nom de l'associació i amb el seu correu. El registre del `.cat` té una oferta per a entitats sense ànim de lucre (6 € l'any + IVA, també a les renovacions): cal demanar el codi a domini.cat **abans** de registrar el domini.
-
-Quan hi hagi domini, cal fer absoluta l'adreça de `og:image` a `src/plantilles.mjs`, perquè la imatge surti en compartir enllaços.
+Aquesta web és a `trail.balcoemporda.cat`, un subdomini del domini de l'associació. Els registres DNS i la configuració de les tres webs són al README de la pàgina de l'associació (`C:\Codi\BalcoEmporda`). L'adreça antiga (`enmoreta.github.io/raceWeb/`) es redirigeix sola al domini.
 
 ## Pendent de decidir amb l'organització
 

@@ -4,7 +4,7 @@
     {
       "titol": "Organitzen",
       "entitats": [
-        { "nom": "Associació Excursionista Balcó de l'Empordà", "logo": "img/logo-aebe.png", "url": "https://enmoreta.github.io/assWeb/" },
+        { "nom": "Associació Excursionista Balcó de l'Empordà", "logo": "img/logo-aebe.png", "url": "https://balcoemporda.cat/" },
         { "nom": "Associació Cultural i Recreativa El Fitó", "logo": "img/entitats/fito.png" }
       ]
     },
