@@ -62,9 +62,9 @@
       "titol": "Aparcament",
       "text": "Hi ha zones d'aparcament a menys de 5 minuts a peu de la sortida.",
       "enllacos": [
-        { "text": "Avinguda Mas Oriol", "url": "https://maps.app.goo.gl/k384ssnwzMeDvJ4w7" },
-        { "text": "Escola Martí Inglés", "url": "https://maps.app.goo.gl/nVbmmBVv531Q8LeM9" },
-        { "text": "Aparcament Municipal", "url": "https://maps.app.goo.gl/PS18DJrw4Sq1zAQEA" }
+        { "text": "Avinguda Mas Oriol al mapa", "url": "https://maps.app.goo.gl/k384ssnwzMeDvJ4w7" },
+        { "text": "Escola Martí Inglés al mapa", "url": "https://maps.app.goo.gl/nVbmmBVv531Q8LeM9" },
+        { "text": "Aparcament públic municipal al mapa", "url": "https://maps.app.goo.gl/PS18DJrw4Sq1zAQEA" }
       ]
     },
     { "titol": "Lavabos", "text": "Al soterrani del Centre Cívic." },
