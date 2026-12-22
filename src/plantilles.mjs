@@ -65,7 +65,10 @@ function pagina({ edicio, curses, titol, descripcio, actiu, cos, jsonLd }) {
 <meta property="og:description" content="${esc(descripcio)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
-<meta property="og:image" content="https://trail.balcoemporda.cat/img/logo-aebe.png">
+<meta property="og:image" content="https://trail.balcoemporda.cat/img/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1d372d">
 <link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css">
