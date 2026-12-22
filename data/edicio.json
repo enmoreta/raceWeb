@@ -22,14 +22,8 @@
     "tallaAssegurada": "2027-02-10"
   },
   "novetats": [
-    {
-      "titol": "Recorreguts nous",
-      "text": "La Trail fa 19 km i 1.500 m de desnivell positiu. L'Exprés estrena traçat: 12 km i 900 m+, amb pujada fins a Sant Pere de Rodes."
-    },
-    {
-      "titol": "Sense gots",
-      "text": "No hi haurà gots als avituallaments. Porta el teu got reutilitzable o el teu bidó."
-    }
+    { "titol": "Recorreguts nous", "text": "La Trail fa 19 km i 1.500 m de desnivell positiu. L'Exprés estrena traçat: 12 km i 900 m+, amb pujada fins a Sant Pere de Rodes." },
+    { "titol": "Sense gots", "text": "No hi haurà gots als avituallaments. Porta el teu got reutilitzable o el teu bidó." }
   ],
   "parcNatural": {
     "titol": "Dins del Parc Natural del Cap de Creus",
@@ -65,7 +59,7 @@
       ]
     },
     { "titol": "Aparcament", "text": "Hi ha zones d'aparcament a menys de 5 minuts a peu de la sortida." },
-    { "titol": "Dutxes i lavabos", "text": "Al soterrani del Centre Cívic. No podem assegurar aigua calenta per a tothom." },
+    { "titol": "Lavabos", "text": "Al soterrani del Centre Cívic." },
     { "titol": "Guarda-roba i guarda-claus", "text": "A la zona de sortida i arribada, al costat de l'avituallament. Si deixeu roba, dueu-la dins d'una bossa." },
     { "titol": "Servei mèdic", "text": "Hi haurà una ambulància amb tècnics sanitaris a la zona de sortida i arribada, i farmacioles als avituallaments." },
     { "titol": "Marcatge", "text": "Cada recorregut té cintes d'un color diferent. En els punts conflictius es reforçarà la senyalització." }
