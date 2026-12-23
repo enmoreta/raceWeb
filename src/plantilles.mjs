@@ -1,6 +1,11 @@
 // Plantilles HTML de la web. Cada funció rep les dades ja carregades i retorna una pàgina sencera.
 // Les classes de Tailwind que s'hi fan servir les recull input.css (@source), per això han d'aparèixer senceres al text.
 
+// Comptador de visites (balcoemporda.goatcounter.com), compartit per les tres webs: per això el camí inclou el domini.
+// No fa servir galetes i no compta les visites a localhost.
+const comptador = `<script>window.goatcounter = { path: () => location.host + location.pathname.replace(/index\\.html$/, "") };</script>
+<script data-goatcounter="https://balcoemporda.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>`;
+
 export const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -74,6 +79,7 @@ function pagina({ edicio, curses, titol, descripcio, actiu, cos, jsonLd }) {
 <link rel="icon" href="img/logo-cursa.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css">
 ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ""}
+${comptador}
 </head>
 <body class="flex min-h-screen flex-col bg-pedra text-verdera-950 antialiased">
 <a href="#contingut" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2">Salta al contingut</a>
@@ -154,6 +160,7 @@ ${cos}
       </div>
     </div>
   </div>
+  <p class="mx-auto max-w-6xl px-4 pb-8 text-xs text-verdera-400">Comptem les visites de manera anònima, sense galetes.</p>
 </footer>
 </body>
 </html>

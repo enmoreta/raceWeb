@@ -74,6 +74,12 @@ La imatge que surt en compartir la web (WhatsApp, Facebook…) és `public/img/c
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --hide-scrollbars --user-data-dir="$env:TEMP\edge-og" --window-size=1200,630 --force-device-scale-factor=1 --screenshot="C:\Codi\TrailBalcoEmporda\public\img\compartir.png" "file:///C:/Codi/TrailBalcoEmporda/eines/compartir.html"
 ```
 
+## Estadístiques de visites
+
+Les tres webs (associació, Trail i Kids) envien les visites al mateix compte de GoatCounter: https://balcoemporda.goatcounter.com. Cada pàgina hi surt amb el seu domini al davant (per exemple `trail.balcoemporda.cat/mini.html`), i es pot filtrar per domini. El codi és a la constant `comptador` de `src/plantilles.mjs`.
+
+No fa servir galetes, i les visites a `localhost` no es compten. Perquè un navegador no compti (el de qui fa la web, per exemple), s'hi ha d'obrir un cop cada web amb `#toggle-goatcounter` al final de l'adreça.
+
 ## Pendent de decidir amb l'organització
 
 Les dades del 2027 surten de `G:\AEBalcoEmporda\Cursa\Hivern\2027`: `Reglament2027.docx` (17/11/2026), `Programa2027.docx` (25/8/2026) i els GPX. Quan no coincideixen, mana el reglament, que és més recent.
