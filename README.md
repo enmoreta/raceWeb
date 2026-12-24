@@ -74,6 +74,10 @@ La imatge que surt en compartir la web (WhatsApp, Facebook…) és `public/img/c
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --hide-scrollbars --user-data-dir="$env:TEMP\edge-og" --window-size=1200,630 --force-device-scale-factor=1 --screenshot="C:\Codi\TrailBalcoEmporda\public\img\compartir.png" "file:///C:/Codi/TrailBalcoEmporda/eines/compartir.html"
 ```
 
+## Cercadors
+
+En generar la web també es fan `sitemap.xml`, amb les pàgines públiques, i `robots.txt`, que diu als cercadors on és. Les pàgines noves s'hi afegeixen soles.
+
 ## Estadístiques de visites
 
 Les tres webs (associació, Trail i Kids) envien les visites al mateix compte de GoatCounter: https://balcoemporda.goatcounter.com. Cada pàgina hi surt amb el seu domini al davant (per exemple `trail.balcoemporda.cat/mini.html`), i es pot filtrar per domini. El codi és a la constant `comptador` de `src/plantilles.mjs`.

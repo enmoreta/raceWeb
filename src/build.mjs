@@ -104,4 +104,11 @@ for (const c of curses) pagines[urlCursa(c)] = cursa({ edicio, curses, productes
 // Els enllaços a altres webs (inscripcions, xarxes, mapes, curses.cat...) s'obren en una pestanya nova
 const pestanyaNova = (html) => html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
 for (const [nom, html] of Object.entries(pagines)) await writeFile(path.join(dist, nom), pestanyaNova(html), "utf8");
+
+// Per als cercadors: sitemap.xml amb les pàgines públiques i robots.txt, que diu on és
+const web = "https://trail.balcoemporda.cat/";
+const mapa = Object.keys(pagines).map((p) => `  <url><loc>${web}${p === "index.html" ? "" : p}</loc></url>`).join("\n");
+await writeFile(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${mapa}\n</urlset>\n`, "utf8");
+await writeFile(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${web}sitemap.xml\n`, "utf8");
+
 console.log(`Generades ${Object.keys(pagines).length} pàgines a dist/`);
