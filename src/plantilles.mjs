@@ -708,3 +708,23 @@ export function organitzacioPagina({ edicio, curses, organitzacio }) {
 </div>`;
   return pagina({ edicio, curses, actiu: "organitzacio", titol: "Organització", descripcio: `Organitzadors i col·laboradors del ${edicio.nom} ${edicio.any}.`, cos });
 }
+
+// Pàgina per a les adreces que no existeixen
+export function noTrobada({ edicio, curses }) {
+  const classe = `${classeBoto} border border-white/40 text-white hover:bg-white/10`;
+  const cos = `
+<section class="relative overflow-hidden bg-gradient-to-b from-verdera-950 to-verdera-700 pb-56 pt-16 text-center text-white sm:pb-72 sm:pt-24">
+  <div class="relative mx-auto max-w-2xl px-4">
+    <p class="font-semibold text-terra-300">Error 404</p>
+    <h1 class="mt-2 font-display text-4xl font-extrabold sm:text-6xl">T'has sortit del recorregut</h1>
+    <p class="mt-4 text-lg text-verdera-100">Per aquí no hi ha cintes: aquesta pàgina no existeix o ha canviat de lloc.</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      ${boto("index.html", "Torna a l'inici")}
+      <a href="index.html#curses" class="${classe}">Les curses</a>
+      <a href="classificacions.html" class="${classe}">Classificacions</a>
+    </div>
+  </div>
+  ${muntanyes}
+</section>`;
+  return pagina({ edicio, curses, titol: "Pàgina no trobada", descripcio: "Aquesta pàgina no existeix.", cos });
+}

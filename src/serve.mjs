@@ -18,6 +18,8 @@ createServer(async (req, res) => {
     const cos = await readFile(fitxer);
     res.writeHead(200, { "content-type": tipus[path.extname(fitxer)] ?? "application/octet-stream" }).end(cos);
   } catch {
-    res.writeHead(404, { "content-type": "text/plain; charset=utf-8" }).end("No trobat");
+    // Com GitHub Pages: el que no existeix ensenya 404.html
+    const cos = await readFile(path.join(dist, "404.html")).catch(() => "No trobat");
+    res.writeHead(404, { "content-type": "text/html; charset=utf-8" }).end(cos);
   }
 }).listen(port, () => console.log(`http://localhost:${port}`));
