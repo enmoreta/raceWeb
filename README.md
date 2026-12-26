@@ -66,9 +66,11 @@ Com que es publica amb GitHub Actions, el domini es configura només a GitHub: n
 
 Aquesta web és a `trail.balcoemporda.cat`, un subdomini del domini de l'associació. Els registres DNS i la configuració de les tres webs són al README de la pàgina de l'associació (`C:\Codi\BalcoEmporda`). L'adreça antiga (`enmoreta.github.io/raceWeb/`) es redirigeix sola al domini.
 
-### Imatge per compartir
+### Cartell i imatge per compartir
 
-La imatge que surt en compartir la web (WhatsApp, Facebook…) és `public/img/compartir.png` (1200×630). No porta cap data, perquè serveixi per a totes les edicions. Per canviar-la, edita `eines/compartir.html` i torna-la a generar:
+El cartell de l'edició és a `cartell`, dins d'`edicio.json`: el sencer, el reduït de la portada i la imatge que surt en compartir la web (WhatsApp, Facebook…). En preparar una edició nova, treu `cartell` fins que hi hagi el nou. El banner de la web de l'associació va a part, al seu repositori.
+
+Sense `cartell`, en compartir la web surt `public/img/compartir.png` (1200×630). No porta cap data, perquè serveixi per a totes les edicions. Per canviar-la, edita `eines/compartir.html` i torna-la a generar:
 
 ```powershell
 & "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --hide-scrollbars --user-data-dir="$env:TEMP\edge-og" --window-size=1200,630 --force-device-scale-factor=1 --screenshot="C:\Codi\TrailBalcoEmporda\public\img\compartir.png" "file:///C:/Codi/TrailBalcoEmporda/eines/compartir.html"

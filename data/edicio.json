@@ -30,6 +30,11 @@
     "text": "La cursa transcorre en gran manera, dins dels límits del Parc Natural de Cap de Creus. Es tracta d’un lloc privilegiat amb elevats valors naturals i culturals. Acull hàbitats fràgils i espècies de flora i fauna protegides per llei i que poden veure's afectades pel trepig de persones fora de les zones habilitades. Per aquest motiu, és molt important seguir sempre els itineraris senyalitzats i no sortir dels camins establerts. Caminar o córrer fora dels recorreguts marcats, a més de provocar la degradació de la vegetació, també implica un increment de l'erosió del sòl i molèsties a la fauna. Respectar els itineraris és una manera senzilla però fonamental de gaudir de l'entorn i contribuir a la seva conservació i biodiversitat.",
     "font": "Text facilitat pel Parc Natural del Cap de Creus"
   },
+  "cartell": {
+    "imatge": "img/cartell-2027.jpg",
+    "petit": "img/cartell-2027-petit.webp",
+    "compartir": "img/compartir-2027.jpg"
+  },
   "circuit": null,
   "programa": [
     { "dia": "2027-02-20", "hora": "10:00", "text": "Curses infantils (programa a part del Consell Esportiu de l'Alt Empordà)", "lloc": "Mas Cusí" },

@@ -71,7 +71,7 @@ function pagina({ edicio, curses, titol, descripcio, actiu, cos, jsonLd }) {
 <meta property="og:description" content="${esc(descripcio)}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ca_ES">
-<meta property="og:image" content="https://trail.balcoemporda.cat/img/compartir.png">
+<meta property="og:image" content="https://trail.balcoemporda.cat/${esc(edicio.cartell?.compartir ?? "img/compartir.png")}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -201,6 +201,42 @@ function targetaCursa(c) {
   </a>`;
 }
 
+// Resum de preus: una fila per cursa (o per edat, si canvia), amb el preu online i el presencial.
+// Surt dels "preus" de curses.json: el concepte diu si és online, presencial o tots dos, i per a qui.
+function panellPreus({ edicio, curses }) {
+  const fila = (nom, detall, online, presencial, mes = "") => `<tr>
+          <th scope="row" class="py-3 pr-2 text-left font-semibold text-verdera-900">${nom}${detall ? `<span class="block text-sm font-normal text-verdera-600">${esc(detall)}</span>` : ""}</th>
+          ${[online, presencial].map((p) => `<td class="py-3 pl-2 text-right font-display text-lg font-bold whitespace-nowrap text-verdera-900">${p === undefined ? "–" : mes + euros(p)}</td>`).join("")}
+        </tr>`;
+  const files = curses.filter((c) => c.preus?.length).flatMap((c) => {
+    const grups = new Map();
+    for (const { concepte, preu } of c.preus) {
+      const qui = /^(online|presencial)/i.test(concepte) ? "" : concepte.split(/[,(]/)[0].trim();
+      const grup = grups.get(qui) ?? grups.set(qui, {}).get(qui);
+      const online = /online/i.test(concepte), presencial = /presencial/i.test(concepte);
+      if (online || !presencial) grup.online = preu;
+      if (presencial || !online) grup.presencial = preu;
+    }
+    return [...grups].map(([qui, g]) => fila(`<a href="${urlCursa(c)}" class="hover:underline">${esc(c.nom)}</a>`, qui, g.online, g.presencial));
+  });
+  const aPart = curses.filter((c) => !c.preus?.length && c.web);
+  return `<div id="preus" class="scroll-mt-24 rounded-2xl bg-white p-6 shadow-sm sm:col-span-2 lg:col-span-3">
+      <h3 class="font-semibold text-verdera-900">Preus</h3>
+      <table class="mt-2 w-full">
+        <thead><tr class="align-bottom text-sm text-verdera-600">
+          <th scope="col" class="py-2 text-left font-medium">Cursa</th>
+          <th scope="col" class="py-2 pl-2 text-right font-medium">Online<span class="block text-xs font-normal">fins ${esc(ambArticle(edicio.tancamentInscripcions))}</span></th>
+          <th scope="col" class="py-2 pl-2 text-right font-medium">Presencial</th>
+        </tr></thead>
+        <tbody class="divide-y divide-verdera-100 border-t border-verdera-100">
+        ${files.join("")}
+        ${edicio.samarreta ? fila("Samarreta", "Opcional", edicio.samarreta.online, edicio.samarreta.presencial, "+") : ""}
+        </tbody>
+      </table>
+      ${aPart.map((c) => `<p class="mt-3 text-sm text-verdera-700">${esc(c.nom)}: tota la informació, a la <a href="${esc(c.web)}" class="font-semibold text-terra-600 hover:underline">web de les curses infantils</a>.</p>`).join("")}
+    </div>`;
+}
+
 export function inici({ edicio, curses }) {
   const programa = edicio.dies
     .map((dia) => {
@@ -240,8 +276,9 @@ export function inici({ edicio, curses }) {
 
   const cos = `
 <section class="relative overflow-hidden bg-gradient-to-b from-verdera-950 via-verdera-900 to-verdera-700 pb-40 pt-16 text-white sm:pb-56 sm:pt-24">
-  <div class="absolute right-[12%] top-16 size-20 rounded-full bg-terra-300/60 sm:size-28" aria-hidden="true"></div>
-  <div class="relative mx-auto max-w-6xl px-4">
+  ${edicio.cartell ? "" : `<div class="absolute right-[12%] top-16 size-20 rounded-full bg-terra-300/60 sm:size-28" aria-hidden="true"></div>`}
+  <div class="relative z-10 mx-auto max-w-6xl px-4${edicio.cartell ? " md:grid md:grid-cols-[1fr_auto] md:items-center md:gap-10" : ""}">
+    <div>
     <p class="text-sm font-semibold uppercase tracking-[0.2em] text-terra-300">${esc(edicio.lloc)} · ${esc(diesEdicio(edicio.dies))}</p>
     <h1 class="mt-4 max-w-3xl font-display text-5xl font-extrabold leading-tight sm:text-7xl">${esc(edicio.nom)}</h1>
     <p class="mt-4 text-xl text-verdera-100 sm:text-2xl">${esc(edicio.lema)}</p>
@@ -249,6 +286,14 @@ export function inici({ edicio, curses }) {
       ${botoInscripcions(edicio, "Inscriu-t'hi")}
       <a href="#curses" class="inline-flex items-center rounded-full border border-white/40 px-5 py-2.5 font-semibold text-white transition hover:bg-white/10">Veure les curses</a>
     </div>
+    </div>
+    ${
+      edicio.cartell
+        ? `<a href="${esc(edicio.cartell.imatge)}" target="_blank" rel="noopener" class="mx-auto mt-10 block w-52 rounded-xl shadow-2xl ring-1 ring-white/20 transition hover:scale-[1.02] md:mx-0 md:mt-0 md:w-64 lg:w-72">
+      <img src="${esc(edicio.cartell.petit)}" alt="Cartell del ${esc(edicio.nom)} ${edicio.any}. Obre'l en gran" width="640" height="960" class="h-auto w-full rounded-xl">
+    </a>`
+        : ""
+    }
   </div>
   ${muntanyes}
 </section>
@@ -278,7 +323,7 @@ ${edicio.parcNatural ? `<section class="mx-auto mt-10 max-w-6xl px-4">${avisParc
 
 <section class="mx-auto mt-20 max-w-6xl px-4">
   <h2 class="font-display text-3xl font-bold text-verdera-900">Informació pràctica</h2>
-  <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">${infoPractica}</div>
+  <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">${panellPreus({ edicio, curses: ordenades })}${infoPractica}</div>
 </section>
 ${
   // Si la cursa forma part d'un circuit aquella edició (p. ex. Empordà Trail Series), "circuit": {nom, url, text} a edicio.json

@@ -79,6 +79,17 @@
         "font": { "type": "string" }
       }
     },
+    "cartell": {
+      "description": "Cartell de l'edició. Sense aquest camp, la portada surt sense cartell i es comparteix la imatge genèrica.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["imatge", "petit", "compartir"],
+      "properties": {
+        "imatge": { "type": "string", "description": "Cartell sencer, el que s'obre en clicar-lo." },
+        "petit": { "type": "string", "description": "Cartell reduït (640×960) per a la portada." },
+        "compartir": { "type": "string", "description": "Imatge que surt en compartir la web (1200×630)." }
+      }
+    },
     "circuit": {
       "description": "Circuit del qual forma part la cursa aquesta edició, o null si no en forma part.",
       "oneOf": [
